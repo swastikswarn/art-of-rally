@@ -1,0 +1,276 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://src/ui/CarSelect.gd" id="1_cs"]
+
+[sub_resource type="StyleBoxFlat" id="StyleSpec"]
+bg_color = Color(0.11, 0.13, 0.16, 0.90)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 1, 1, 0.16)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+content_margin_left = 28.0
+content_margin_top = 24.0
+content_margin_right = 28.0
+content_margin_bottom = 24.0
+
+[sub_resource type="Environment" id="Environment_Car"]
+background_mode = 1
+background_color = Color(0.15, 0.18, 0.22, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.80, 0.85, 0.92, 1)
+ambient_light_energy = 0.55
+tonemap_mode = 4
+
+[sub_resource type="CylinderMesh" id="PadMesh"]
+top_radius = 2.8
+bottom_radius = 3.0
+height = 0.14
+
+[node name="CarSelect" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_cs")
+
+[node name="Bg" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.11, 0.13, 0.17, 1)
+
+[node name="Header" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 64.0
+offset_top = 34.0
+offset_right = -64.0
+offset_bottom = 84.0
+grow_horizontal = 2
+theme_override_constants/separation = 14
+
+[node name="CrumbLabel" type="Label" parent="Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 28
+text = "finland / noormarkku / select car"
+
+[node name="UnlockAllBtn" type="Button" parent="Header"]
+custom_minimum_size = Vector2(190, 40)
+layout_mode = 2
+text = "unlock all 66: off"
+
+[node name="BackBtn" type="Button" parent="Header"]
+custom_minimum_size = Vector2(140, 40)
+layout_mode = 2
+text = "← stages"
+
+[node name="GroupTabs" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 64.0
+offset_top = 100.0
+offset_right = -64.0
+offset_bottom = 146.0
+grow_horizontal = 2
+theme_override_constants/separation = 10
+
+[node name="MainRow" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 64.0
+offset_top = 170.0
+offset_right = -64.0
+offset_bottom = -184.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 28
+
+[node name="TurntableBox" type="SubViewportContainer" parent="MainRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.65
+stretch = true
+
+[node name="SubViewport" type="SubViewport" parent="MainRow/TurntableBox"]
+handle_input_locally = false
+msaa_3d = 2
+size = Vector2i(1100, 720)
+render_target_update_mode = 4
+
+[node name="CarWorld" type="Node3D" parent="MainRow/TurntableBox/SubViewport"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="MainRow/TurntableBox/SubViewport/CarWorld"]
+environment = SubResource("Environment_Car")
+
+[node name="KeySun" type="DirectionalLight3D" parent="MainRow/TurntableBox/SubViewport/CarWorld"]
+transform = Transform3D(0.766, -0.454, 0.454, 0, 0.707, 0.707, -0.642, -0.541, 0.541, 0, 12, 0)
+light_energy = 1.5
+shadow_enabled = true
+
+[node name="Pad" type="MeshInstance3D" parent="MainRow/TurntableBox/SubViewport/CarWorld"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.07, 0)
+mesh = SubResource("PadMesh")
+
+[node name="CarCam" type="Camera3D" parent="MainRow/TurntableBox/SubViewport/CarWorld"]
+transform = Transform3D(1, 0, 0, 0, 0.9455, 0.3256, 0, -0.3256, 0.9455, 0, 2.2, 6.0)
+fov = 38.0
+
+[node name="SpecPanel" type="PanelContainer" parent="MainRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleSpec")
+
+[node name="VBox" type="VBoxContainer" parent="MainRow/SpecPanel"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="CarTitle" type="Label" parent="MainRow/SpecPanel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "das hammer v2"
+
+[node name="CarReal" type="Label" parent="MainRow/SpecPanel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(0.95, 0.75, 0.26, 1)
+text = "group b • 1985 Audi Sport quattro S1"
+
+[node name="StatsLabel" type="Label" parent="MainRow/SpecPanel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(0.97, 0.95, 0.91, 0.85)
+text = "470 hp  •  1080 kg  •  awd  •  178 km/h"
+
+[node name="BarsBox" type="VBoxContainer" parent="MainRow/SpecPanel/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="PowerRow" type="VBoxContainer" parent="MainRow/SpecPanel/VBox/BarsBox"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Lbl" type="Label" parent="MainRow/SpecPanel/VBox/BarsBox/PowerRow"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(0.97, 0.95, 0.91, 0.65)
+text = "power"
+
+[node name="BarBg" type="ColorRect" parent="MainRow/SpecPanel/VBox/BarsBox/PowerRow"]
+custom_minimum_size = Vector2(0, 7)
+layout_mode = 2
+color = Color(1, 1, 1, 0.12)
+
+[node name="Fill" type="ColorRect" parent="MainRow/SpecPanel/VBox/BarsBox/PowerRow/BarBg"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 0.85
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.95, 0.75, 0.26, 1)
+
+[node name="SpeedRow" type="VBoxContainer" parent="MainRow/SpecPanel/VBox/BarsBox"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Lbl" type="Label" parent="MainRow/SpecPanel/VBox/BarsBox/SpeedRow"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(0.97, 0.95, 0.91, 0.65)
+text = "top speed"
+
+[node name="BarBg" type="ColorRect" parent="MainRow/SpecPanel/VBox/BarsBox/SpeedRow"]
+custom_minimum_size = Vector2(0, 7)
+layout_mode = 2
+color = Color(1, 1, 1, 0.12)
+
+[node name="Fill" type="ColorRect" parent="MainRow/SpecPanel/VBox/BarsBox/SpeedRow/BarBg"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 0.88
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.91, 0.28, 0.24, 1)
+
+[node name="GripRow" type="VBoxContainer" parent="MainRow/SpecPanel/VBox/BarsBox"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Lbl" type="Label" parent="MainRow/SpecPanel/VBox/BarsBox/GripRow"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(0.97, 0.95, 0.91, 0.65)
+text = "grip & aero"
+
+[node name="BarBg" type="ColorRect" parent="MainRow/SpecPanel/VBox/BarsBox/GripRow"]
+custom_minimum_size = Vector2(0, 7)
+layout_mode = 2
+color = Color(1, 1, 1, 0.12)
+
+[node name="Fill" type="ColorRect" parent="MainRow/SpecPanel/VBox/BarsBox/GripRow/BarBg"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 0.92
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.30, 0.85, 0.48, 1)
+
+[node name="LockLabel" type="Label" parent="MainRow/SpecPanel/VBox"]
+layout_mode = 2
+autowrap_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "status: unlocked"
+
+[node name="LiveryLbl" type="Label" parent="MainRow/SpecPanel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.97, 0.95, 0.91, 0.65)
+text = "livery paint override"
+
+[node name="LiveryRow" type="HBoxContainer" parent="MainRow/SpecPanel/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Spacer" type="Control" parent="MainRow/SpecPanel/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="StartBtn" type="Button" parent="MainRow/SpecPanel/VBox"]
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "start stage  →"
+
+[node name="CarouselScroll" type="ScrollContainer" parent="."]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 64.0
+offset_top = -152.0
+offset_right = -64.0
+offset_bottom = -34.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="CarStrip" type="HBoxContainer" parent="CarouselScroll"]
+layout_mode = 2
+theme_override_constants/separation = 12

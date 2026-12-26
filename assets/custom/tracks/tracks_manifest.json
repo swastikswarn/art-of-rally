@@ -1,0 +1,1010 @@
+[
+  {
+    "location": "Finland",
+    "location_slug": "finland",
+    "stage_name": "Noormarkku",
+    "stage_slug": "noormarkku",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18656.4,
+    "road_type": "gravel",
+    "blend": "assets/custom/tracks/finland/noormarkku/noormarkku.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/finland/noormarkku/noormarkku_spring.glb",
+      "summer": "assets/custom/tracks/finland/noormarkku/noormarkku_summer.glb",
+      "autumn": "assets/custom/tracks/finland/noormarkku/noormarkku_autumn.glb",
+      "winter": "assets/custom/tracks/finland/noormarkku/noormarkku_winter.glb"
+    }
+  },
+  {
+    "location": "Finland",
+    "location_slug": "finland",
+    "stage_name": "Lamppi",
+    "stage_slug": "lamppi",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18692.2,
+    "road_type": "gravel",
+    "blend": "assets/custom/tracks/finland/lamppi/lamppi.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/finland/lamppi/lamppi_spring.glb",
+      "summer": "assets/custom/tracks/finland/lamppi/lamppi_summer.glb",
+      "autumn": "assets/custom/tracks/finland/lamppi/lamppi_autumn.glb",
+      "winter": "assets/custom/tracks/finland/lamppi/lamppi_winter.glb"
+    }
+  },
+  {
+    "location": "Finland",
+    "location_slug": "finland",
+    "stage_name": "Palus",
+    "stage_slug": "palus",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18654.9,
+    "road_type": "gravel",
+    "blend": "assets/custom/tracks/finland/palus/palus.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/finland/palus/palus_spring.glb",
+      "summer": "assets/custom/tracks/finland/palus/palus_summer.glb",
+      "autumn": "assets/custom/tracks/finland/palus/palus_autumn.glb",
+      "winter": "assets/custom/tracks/finland/palus/palus_winter.glb"
+    }
+  },
+  {
+    "location": "Finland",
+    "location_slug": "finland",
+    "stage_name": "Lassila",
+    "stage_slug": "lassila",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18661.9,
+    "road_type": "gravel",
+    "blend": "assets/custom/tracks/finland/lassila/lassila.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/finland/lassila/lassila_spring.glb",
+      "summer": "assets/custom/tracks/finland/lassila/lassila_summer.glb",
+      "autumn": "assets/custom/tracks/finland/lassila/lassila_autumn.glb",
+      "winter": "assets/custom/tracks/finland/lassila/lassila_winter.glb"
+    }
+  },
+  {
+    "location": "Finland",
+    "location_slug": "finland",
+    "stage_name": "Kairila",
+    "stage_slug": "kairila",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18685.3,
+    "road_type": "gravel",
+    "blend": "assets/custom/tracks/finland/kairila/kairila.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/finland/kairila/kairila_spring.glb",
+      "summer": "assets/custom/tracks/finland/kairila/kairila_summer.glb",
+      "autumn": "assets/custom/tracks/finland/kairila/kairila_autumn.glb",
+      "winter": "assets/custom/tracks/finland/kairila/kairila_winter.glb"
+    }
+  },
+  {
+    "location": "Finland",
+    "location_slug": "finland",
+    "stage_name": "Haapajarvi",
+    "stage_slug": "haapajarvi",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18674.4,
+    "road_type": "gravel",
+    "blend": "assets/custom/tracks/finland/haapajarvi/haapajarvi.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/finland/haapajarvi/haapajarvi_spring.glb",
+      "summer": "assets/custom/tracks/finland/haapajarvi/haapajarvi_summer.glb",
+      "autumn": "assets/custom/tracks/finland/haapajarvi/haapajarvi_autumn.glb",
+      "winter": "assets/custom/tracks/finland/haapajarvi/haapajarvi_winter.glb"
+    }
+  },
+  {
+    "location": "Finland",
+    "location_slug": "finland",
+    "stage_name": "Korkatti Lakes (Free Roam)",
+    "stage_slug": "korkatti_lakes",
+    "is_free_roam": true,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18658.4,
+    "road_type": "gravel",
+    "blend": "assets/custom/tracks/finland/korkatti_lakes/korkatti_lakes.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/finland/korkatti_lakes/korkatti_lakes_spring.glb",
+      "summer": "assets/custom/tracks/finland/korkatti_lakes/korkatti_lakes_summer.glb",
+      "autumn": "assets/custom/tracks/finland/korkatti_lakes/korkatti_lakes_autumn.glb",
+      "winter": "assets/custom/tracks/finland/korkatti_lakes/korkatti_lakes_winter.glb"
+    }
+  },
+  {
+    "location": "Sardinia, Italy",
+    "location_slug": "sardinia",
+    "stage_name": "San Gavino Monreale",
+    "stage_slug": "san_gavino_monreale",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18629.9,
+    "road_type": "dirt_dry",
+    "blend": "assets/custom/tracks/sardinia/san_gavino_monreale/san_gavino_monreale.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/sardinia/san_gavino_monreale/san_gavino_monreale_spring.glb",
+      "summer": "assets/custom/tracks/sardinia/san_gavino_monreale/san_gavino_monreale_summer.glb",
+      "autumn": "assets/custom/tracks/sardinia/san_gavino_monreale/san_gavino_monreale_autumn.glb",
+      "winter": "assets/custom/tracks/sardinia/san_gavino_monreale/san_gavino_monreale_winter.glb"
+    }
+  },
+  {
+    "location": "Sardinia, Italy",
+    "location_slug": "sardinia",
+    "stage_name": "San Benedetto",
+    "stage_slug": "san_benedetto",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18682.0,
+    "road_type": "dirt_dry",
+    "blend": "assets/custom/tracks/sardinia/san_benedetto/san_benedetto.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/sardinia/san_benedetto/san_benedetto_spring.glb",
+      "summer": "assets/custom/tracks/sardinia/san_benedetto/san_benedetto_summer.glb",
+      "autumn": "assets/custom/tracks/sardinia/san_benedetto/san_benedetto_autumn.glb",
+      "winter": "assets/custom/tracks/sardinia/san_benedetto/san_benedetto_winter.glb"
+    }
+  },
+  {
+    "location": "Sardinia, Italy",
+    "location_slug": "sardinia",
+    "stage_name": "Gennamari",
+    "stage_slug": "gennamari",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18631.4,
+    "road_type": "dirt_dry",
+    "blend": "assets/custom/tracks/sardinia/gennamari/gennamari.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/sardinia/gennamari/gennamari_spring.glb",
+      "summer": "assets/custom/tracks/sardinia/gennamari/gennamari_summer.glb",
+      "autumn": "assets/custom/tracks/sardinia/gennamari/gennamari_autumn.glb",
+      "winter": "assets/custom/tracks/sardinia/gennamari/gennamari_winter.glb"
+    }
+  },
+  {
+    "location": "Sardinia, Italy",
+    "location_slug": "sardinia",
+    "stage_name": "Portu Maga",
+    "stage_slug": "portu_maga",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18686.9,
+    "road_type": "dirt_dry",
+    "blend": "assets/custom/tracks/sardinia/portu_maga/portu_maga.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/sardinia/portu_maga/portu_maga_spring.glb",
+      "summer": "assets/custom/tracks/sardinia/portu_maga/portu_maga_summer.glb",
+      "autumn": "assets/custom/tracks/sardinia/portu_maga/portu_maga_autumn.glb",
+      "winter": "assets/custom/tracks/sardinia/portu_maga/portu_maga_winter.glb"
+    }
+  },
+  {
+    "location": "Sardinia, Italy",
+    "location_slug": "sardinia",
+    "stage_name": "Arbus",
+    "stage_slug": "arbus",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18687.9,
+    "road_type": "dirt_dry",
+    "blend": "assets/custom/tracks/sardinia/arbus/arbus.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/sardinia/arbus/arbus_spring.glb",
+      "summer": "assets/custom/tracks/sardinia/arbus/arbus_summer.glb",
+      "autumn": "assets/custom/tracks/sardinia/arbus/arbus_autumn.glb",
+      "winter": "assets/custom/tracks/sardinia/arbus/arbus_winter.glb"
+    }
+  },
+  {
+    "location": "Sardinia, Italy",
+    "location_slug": "sardinia",
+    "stage_name": "Ingurtosu",
+    "stage_slug": "ingurtosu",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18658.2,
+    "road_type": "dirt_dry",
+    "blend": "assets/custom/tracks/sardinia/ingurtosu/ingurtosu.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/sardinia/ingurtosu/ingurtosu_spring.glb",
+      "summer": "assets/custom/tracks/sardinia/ingurtosu/ingurtosu_summer.glb",
+      "autumn": "assets/custom/tracks/sardinia/ingurtosu/ingurtosu_autumn.glb",
+      "winter": "assets/custom/tracks/sardinia/ingurtosu/ingurtosu_winter.glb"
+    }
+  },
+  {
+    "location": "Sardinia, Italy",
+    "location_slug": "sardinia",
+    "stage_name": "San Pietro Island (Free Roam)",
+    "stage_slug": "san_pietro_island",
+    "is_free_roam": true,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18664.0,
+    "road_type": "dirt_dry",
+    "blend": "assets/custom/tracks/sardinia/san_pietro_island/san_pietro_island.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/sardinia/san_pietro_island/san_pietro_island_spring.glb",
+      "summer": "assets/custom/tracks/sardinia/san_pietro_island/san_pietro_island_summer.glb",
+      "autumn": "assets/custom/tracks/sardinia/san_pietro_island/san_pietro_island_autumn.glb",
+      "winter": "assets/custom/tracks/sardinia/san_pietro_island/san_pietro_island_winter.glb"
+    }
+  },
+  {
+    "location": "Norway",
+    "location_slug": "norway",
+    "stage_name": "Kvannkjosen",
+    "stage_slug": "kvannkjosen",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 21293.0,
+    "road_type": "snow",
+    "blend": "assets/custom/tracks/norway/kvannkjosen/kvannkjosen.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/norway/kvannkjosen/kvannkjosen_spring.glb",
+      "summer": "assets/custom/tracks/norway/kvannkjosen/kvannkjosen_summer.glb",
+      "autumn": "assets/custom/tracks/norway/kvannkjosen/kvannkjosen_autumn.glb",
+      "winter": "assets/custom/tracks/norway/kvannkjosen/kvannkjosen_winter.glb"
+    }
+  },
+  {
+    "location": "Norway",
+    "location_slug": "norway",
+    "stage_name": "Grunnfor",
+    "stage_slug": "grunnfor",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18697.0,
+    "road_type": "snow",
+    "blend": "assets/custom/tracks/norway/grunnfor/grunnfor.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/norway/grunnfor/grunnfor_spring.glb",
+      "summer": "assets/custom/tracks/norway/grunnfor/grunnfor_summer.glb",
+      "autumn": "assets/custom/tracks/norway/grunnfor/grunnfor_autumn.glb",
+      "winter": "assets/custom/tracks/norway/grunnfor/grunnfor_winter.glb"
+    }
+  },
+  {
+    "location": "Norway",
+    "location_slug": "norway",
+    "stage_name": "Lake Rostavatn",
+    "stage_slug": "lake_rostavatn",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18674.6,
+    "road_type": "snow",
+    "blend": "assets/custom/tracks/norway/lake_rostavatn/lake_rostavatn.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/norway/lake_rostavatn/lake_rostavatn_spring.glb",
+      "summer": "assets/custom/tracks/norway/lake_rostavatn/lake_rostavatn_summer.glb",
+      "autumn": "assets/custom/tracks/norway/lake_rostavatn/lake_rostavatn_autumn.glb",
+      "winter": "assets/custom/tracks/norway/lake_rostavatn/lake_rostavatn_winter.glb"
+    }
+  },
+  {
+    "location": "Norway",
+    "location_slug": "norway",
+    "stage_name": "Stronstad",
+    "stage_slug": "stronstad",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18651.6,
+    "road_type": "snow",
+    "blend": "assets/custom/tracks/norway/stronstad/stronstad.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/norway/stronstad/stronstad_spring.glb",
+      "summer": "assets/custom/tracks/norway/stronstad/stronstad_summer.glb",
+      "autumn": "assets/custom/tracks/norway/stronstad/stronstad_autumn.glb",
+      "winter": "assets/custom/tracks/norway/stronstad/stronstad_winter.glb"
+    }
+  },
+  {
+    "location": "Norway",
+    "location_slug": "norway",
+    "stage_name": "Skjervoy",
+    "stage_slug": "skjervoy",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18685.0,
+    "road_type": "snow",
+    "blend": "assets/custom/tracks/norway/skjervoy/skjervoy.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/norway/skjervoy/skjervoy_spring.glb",
+      "summer": "assets/custom/tracks/norway/skjervoy/skjervoy_summer.glb",
+      "autumn": "assets/custom/tracks/norway/skjervoy/skjervoy_autumn.glb",
+      "winter": "assets/custom/tracks/norway/skjervoy/skjervoy_winter.glb"
+    }
+  },
+  {
+    "location": "Norway",
+    "location_slug": "norway",
+    "stage_name": "Hamaroy",
+    "stage_slug": "hamaroy",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18686.7,
+    "road_type": "snow",
+    "blend": "assets/custom/tracks/norway/hamaroy/hamaroy.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/norway/hamaroy/hamaroy_spring.glb",
+      "summer": "assets/custom/tracks/norway/hamaroy/hamaroy_summer.glb",
+      "autumn": "assets/custom/tracks/norway/hamaroy/hamaroy_autumn.glb",
+      "winter": "assets/custom/tracks/norway/hamaroy/hamaroy_winter.glb"
+    }
+  },
+  {
+    "location": "Norway",
+    "location_slug": "norway",
+    "stage_name": "Gimsoymyrene (Free Roam)",
+    "stage_slug": "gimsoymyrene",
+    "is_free_roam": true,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 19803.4,
+    "road_type": "snow",
+    "blend": "assets/custom/tracks/norway/gimsoymyrene/gimsoymyrene.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/norway/gimsoymyrene/gimsoymyrene_spring.glb",
+      "summer": "assets/custom/tracks/norway/gimsoymyrene/gimsoymyrene_summer.glb",
+      "autumn": "assets/custom/tracks/norway/gimsoymyrene/gimsoymyrene_autumn.glb",
+      "winter": "assets/custom/tracks/norway/gimsoymyrene/gimsoymyrene_winter.glb"
+    }
+  },
+  {
+    "location": "Germany",
+    "location_slug": "germany",
+    "stage_name": "Hockweiler",
+    "stage_slug": "hockweiler",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18487.2,
+    "road_type": "tarmac",
+    "blend": "assets/custom/tracks/germany/hockweiler/hockweiler.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/germany/hockweiler/hockweiler_spring.glb",
+      "summer": "assets/custom/tracks/germany/hockweiler/hockweiler_summer.glb",
+      "autumn": "assets/custom/tracks/germany/hockweiler/hockweiler_autumn.glb",
+      "winter": "assets/custom/tracks/germany/hockweiler/hockweiler_winter.glb"
+    }
+  },
+  {
+    "location": "Germany",
+    "location_slug": "germany",
+    "stage_name": "Franzenheim",
+    "stage_slug": "franzenheim",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18647.7,
+    "road_type": "tarmac",
+    "blend": "assets/custom/tracks/germany/franzenheim/franzenheim.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/germany/franzenheim/franzenheim_spring.glb",
+      "summer": "assets/custom/tracks/germany/franzenheim/franzenheim_summer.glb",
+      "autumn": "assets/custom/tracks/germany/franzenheim/franzenheim_autumn.glb",
+      "winter": "assets/custom/tracks/germany/franzenheim/franzenheim_winter.glb"
+    }
+  },
+  {
+    "location": "Germany",
+    "location_slug": "germany",
+    "stage_name": "Holzerath",
+    "stage_slug": "holzerath",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18658.4,
+    "road_type": "tarmac",
+    "blend": "assets/custom/tracks/germany/holzerath/holzerath.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/germany/holzerath/holzerath_spring.glb",
+      "summer": "assets/custom/tracks/germany/holzerath/holzerath_summer.glb",
+      "autumn": "assets/custom/tracks/germany/holzerath/holzerath_autumn.glb",
+      "winter": "assets/custom/tracks/germany/holzerath/holzerath_winter.glb"
+    }
+  },
+  {
+    "location": "Germany",
+    "location_slug": "germany",
+    "stage_name": "Farschweiler",
+    "stage_slug": "farschweiler",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 17987.1,
+    "road_type": "tarmac",
+    "blend": "assets/custom/tracks/germany/farschweiler/farschweiler.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/germany/farschweiler/farschweiler_spring.glb",
+      "summer": "assets/custom/tracks/germany/farschweiler/farschweiler_summer.glb",
+      "autumn": "assets/custom/tracks/germany/farschweiler/farschweiler_autumn.glb",
+      "winter": "assets/custom/tracks/germany/farschweiler/farschweiler_winter.glb"
+    }
+  },
+  {
+    "location": "Germany",
+    "location_slug": "germany",
+    "stage_name": "Mertesdorf",
+    "stage_slug": "mertesdorf",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18703.2,
+    "road_type": "tarmac",
+    "blend": "assets/custom/tracks/germany/mertesdorf/mertesdorf.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/germany/mertesdorf/mertesdorf_spring.glb",
+      "summer": "assets/custom/tracks/germany/mertesdorf/mertesdorf_summer.glb",
+      "autumn": "assets/custom/tracks/germany/mertesdorf/mertesdorf_autumn.glb",
+      "winter": "assets/custom/tracks/germany/mertesdorf/mertesdorf_winter.glb"
+    }
+  },
+  {
+    "location": "Germany",
+    "location_slug": "germany",
+    "stage_name": "Gonnesweiler",
+    "stage_slug": "gonnesweiler",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18671.7,
+    "road_type": "tarmac",
+    "blend": "assets/custom/tracks/germany/gonnesweiler/gonnesweiler.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/germany/gonnesweiler/gonnesweiler_spring.glb",
+      "summer": "assets/custom/tracks/germany/gonnesweiler/gonnesweiler_summer.glb",
+      "autumn": "assets/custom/tracks/germany/gonnesweiler/gonnesweiler_autumn.glb",
+      "winter": "assets/custom/tracks/germany/gonnesweiler/gonnesweiler_winter.glb"
+    }
+  },
+  {
+    "location": "Germany",
+    "location_slug": "germany",
+    "stage_name": "Mannebach (Free Roam)",
+    "stage_slug": "mannebach",
+    "is_free_roam": true,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18663.9,
+    "road_type": "tarmac",
+    "blend": "assets/custom/tracks/germany/mannebach/mannebach.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/germany/mannebach/mannebach_spring.glb",
+      "summer": "assets/custom/tracks/germany/mannebach/mannebach_summer.glb",
+      "autumn": "assets/custom/tracks/germany/mannebach/mannebach_autumn.glb",
+      "winter": "assets/custom/tracks/germany/mannebach/mannebach_winter.glb"
+    }
+  },
+  {
+    "location": "Japan",
+    "location_slug": "japan",
+    "stage_name": "Nikko",
+    "stage_slug": "nikko",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18664.6,
+    "road_type": "tarmac",
+    "blend": "assets/custom/tracks/japan/nikko/nikko.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/japan/nikko/nikko_spring.glb",
+      "summer": "assets/custom/tracks/japan/nikko/nikko_summer.glb",
+      "autumn": "assets/custom/tracks/japan/nikko/nikko_autumn.glb",
+      "winter": "assets/custom/tracks/japan/nikko/nikko_winter.glb"
+    }
+  },
+  {
+    "location": "Japan",
+    "location_slug": "japan",
+    "stage_name": "Tsumagoi",
+    "stage_slug": "tsumagoi",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18687.2,
+    "road_type": "tarmac",
+    "blend": "assets/custom/tracks/japan/tsumagoi/tsumagoi.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/japan/tsumagoi/tsumagoi_spring.glb",
+      "summer": "assets/custom/tracks/japan/tsumagoi/tsumagoi_summer.glb",
+      "autumn": "assets/custom/tracks/japan/tsumagoi/tsumagoi_autumn.glb",
+      "winter": "assets/custom/tracks/japan/tsumagoi/tsumagoi_winter.glb"
+    }
+  },
+  {
+    "location": "Japan",
+    "location_slug": "japan",
+    "stage_name": "Mount Haruna",
+    "stage_slug": "mount_haruna",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18665.9,
+    "road_type": "tarmac",
+    "blend": "assets/custom/tracks/japan/mount_haruna/mount_haruna.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/japan/mount_haruna/mount_haruna_spring.glb",
+      "summer": "assets/custom/tracks/japan/mount_haruna/mount_haruna_summer.glb",
+      "autumn": "assets/custom/tracks/japan/mount_haruna/mount_haruna_autumn.glb",
+      "winter": "assets/custom/tracks/japan/mount_haruna/mount_haruna_winter.glb"
+    }
+  },
+  {
+    "location": "Japan",
+    "location_slug": "japan",
+    "stage_name": "Akagi",
+    "stage_slug": "akagi",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18678.1,
+    "road_type": "tarmac",
+    "blend": "assets/custom/tracks/japan/akagi/akagi.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/japan/akagi/akagi_spring.glb",
+      "summer": "assets/custom/tracks/japan/akagi/akagi_summer.glb",
+      "autumn": "assets/custom/tracks/japan/akagi/akagi_autumn.glb",
+      "winter": "assets/custom/tracks/japan/akagi/akagi_winter.glb"
+    }
+  },
+  {
+    "location": "Japan",
+    "location_slug": "japan",
+    "stage_name": "Irohazaka",
+    "stage_slug": "irohazaka",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 17109.1,
+    "road_type": "tarmac",
+    "blend": "assets/custom/tracks/japan/irohazaka/irohazaka.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/japan/irohazaka/irohazaka_spring.glb",
+      "summer": "assets/custom/tracks/japan/irohazaka/irohazaka_summer.glb",
+      "autumn": "assets/custom/tracks/japan/irohazaka/irohazaka_autumn.glb",
+      "winter": "assets/custom/tracks/japan/irohazaka/irohazaka_winter.glb"
+    }
+  },
+  {
+    "location": "Japan",
+    "location_slug": "japan",
+    "stage_name": "Shirogane",
+    "stage_slug": "shirogane",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18681.4,
+    "road_type": "tarmac",
+    "blend": "assets/custom/tracks/japan/shirogane/shirogane.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/japan/shirogane/shirogane_spring.glb",
+      "summer": "assets/custom/tracks/japan/shirogane/shirogane_summer.glb",
+      "autumn": "assets/custom/tracks/japan/shirogane/shirogane_autumn.glb",
+      "winter": "assets/custom/tracks/japan/shirogane/shirogane_winter.glb"
+    }
+  },
+  {
+    "location": "Japan",
+    "location_slug": "japan",
+    "stage_name": "Kanto Mountains (Free Roam)",
+    "stage_slug": "kanto_mountains",
+    "is_free_roam": true,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18673.2,
+    "road_type": "tarmac",
+    "blend": "assets/custom/tracks/japan/kanto_mountains/kanto_mountains.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/japan/kanto_mountains/kanto_mountains_spring.glb",
+      "summer": "assets/custom/tracks/japan/kanto_mountains/kanto_mountains_summer.glb",
+      "autumn": "assets/custom/tracks/japan/kanto_mountains/kanto_mountains_autumn.glb",
+      "winter": "assets/custom/tracks/japan/kanto_mountains/kanto_mountains_winter.glb"
+    }
+  },
+  {
+    "location": "Kenya",
+    "location_slug": "kenya",
+    "stage_name": "Lake Nakuru",
+    "stage_slug": "lake_nakuru",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18633.2,
+    "road_type": "red_dirt",
+    "blend": "assets/custom/tracks/kenya/lake_nakuru/lake_nakuru.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/kenya/lake_nakuru/lake_nakuru_spring.glb",
+      "summer": "assets/custom/tracks/kenya/lake_nakuru/lake_nakuru_summer.glb",
+      "autumn": "assets/custom/tracks/kenya/lake_nakuru/lake_nakuru_autumn.glb",
+      "winter": "assets/custom/tracks/kenya/lake_nakuru/lake_nakuru_winter.glb"
+    }
+  },
+  {
+    "location": "Kenya",
+    "location_slug": "kenya",
+    "stage_name": "Elementeita",
+    "stage_slug": "elementeita",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18682.8,
+    "road_type": "red_dirt",
+    "blend": "assets/custom/tracks/kenya/elementeita/elementeita.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/kenya/elementeita/elementeita_spring.glb",
+      "summer": "assets/custom/tracks/kenya/elementeita/elementeita_summer.glb",
+      "autumn": "assets/custom/tracks/kenya/elementeita/elementeita_autumn.glb",
+      "winter": "assets/custom/tracks/kenya/elementeita/elementeita_winter.glb"
+    }
+  },
+  {
+    "location": "Kenya",
+    "location_slug": "kenya",
+    "stage_name": "Soysambu",
+    "stage_slug": "soysambu",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18742.7,
+    "road_type": "red_dirt",
+    "blend": "assets/custom/tracks/kenya/soysambu/soysambu.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/kenya/soysambu/soysambu_spring.glb",
+      "summer": "assets/custom/tracks/kenya/soysambu/soysambu_summer.glb",
+      "autumn": "assets/custom/tracks/kenya/soysambu/soysambu_autumn.glb",
+      "winter": "assets/custom/tracks/kenya/soysambu/soysambu_winter.glb"
+    }
+  },
+  {
+    "location": "Kenya",
+    "location_slug": "kenya",
+    "stage_name": "Malewa",
+    "stage_slug": "malewa",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18657.7,
+    "road_type": "red_dirt",
+    "blend": "assets/custom/tracks/kenya/malewa/malewa.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/kenya/malewa/malewa_spring.glb",
+      "summer": "assets/custom/tracks/kenya/malewa/malewa_summer.glb",
+      "autumn": "assets/custom/tracks/kenya/malewa/malewa_autumn.glb",
+      "winter": "assets/custom/tracks/kenya/malewa/malewa_winter.glb"
+    }
+  },
+  {
+    "location": "Kenya",
+    "location_slug": "kenya",
+    "stage_name": "Kedong",
+    "stage_slug": "kedong",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18670.0,
+    "road_type": "red_dirt",
+    "blend": "assets/custom/tracks/kenya/kedong/kedong.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/kenya/kedong/kedong_spring.glb",
+      "summer": "assets/custom/tracks/kenya/kedong/kedong_summer.glb",
+      "autumn": "assets/custom/tracks/kenya/kedong/kedong_autumn.glb",
+      "winter": "assets/custom/tracks/kenya/kedong/kedong_winter.glb"
+    }
+  },
+  {
+    "location": "Kenya",
+    "location_slug": "kenya",
+    "stage_name": "Ol Tepesi",
+    "stage_slug": "ol_tepesi",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18675.2,
+    "road_type": "red_dirt",
+    "blend": "assets/custom/tracks/kenya/ol_tepesi/ol_tepesi.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/kenya/ol_tepesi/ol_tepesi_spring.glb",
+      "summer": "assets/custom/tracks/kenya/ol_tepesi/ol_tepesi_summer.glb",
+      "autumn": "assets/custom/tracks/kenya/ol_tepesi/ol_tepesi_autumn.glb",
+      "winter": "assets/custom/tracks/kenya/ol_tepesi/ol_tepesi_winter.glb"
+    }
+  },
+  {
+    "location": "Kenya",
+    "location_slug": "kenya",
+    "stage_name": "Mara Simba (Free Roam)",
+    "stage_slug": "mara_simba",
+    "is_free_roam": true,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18679.9,
+    "road_type": "red_dirt",
+    "blend": "assets/custom/tracks/kenya/mara_simba/mara_simba.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/kenya/mara_simba/mara_simba_spring.glb",
+      "summer": "assets/custom/tracks/kenya/mara_simba/mara_simba_summer.glb",
+      "autumn": "assets/custom/tracks/kenya/mara_simba/mara_simba_autumn.glb",
+      "winter": "assets/custom/tracks/kenya/mara_simba/mara_simba_winter.glb"
+    }
+  },
+  {
+    "location": "Indonesia",
+    "location_slug": "indonesia",
+    "stage_name": "Cikembar",
+    "stage_slug": "cikembar",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18417.7,
+    "road_type": "mud",
+    "blend": "assets/custom/tracks/indonesia/cikembar/cikembar.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/indonesia/cikembar/cikembar_spring.glb",
+      "summer": "assets/custom/tracks/indonesia/cikembar/cikembar_summer.glb",
+      "autumn": "assets/custom/tracks/indonesia/cikembar/cikembar_autumn.glb",
+      "winter": "assets/custom/tracks/indonesia/cikembar/cikembar_winter.glb"
+    }
+  },
+  {
+    "location": "Indonesia",
+    "location_slug": "indonesia",
+    "stage_name": "Loji",
+    "stage_slug": "loji",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18663.3,
+    "road_type": "mud",
+    "blend": "assets/custom/tracks/indonesia/loji/loji.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/indonesia/loji/loji_spring.glb",
+      "summer": "assets/custom/tracks/indonesia/loji/loji_summer.glb",
+      "autumn": "assets/custom/tracks/indonesia/loji/loji_autumn.glb",
+      "winter": "assets/custom/tracks/indonesia/loji/loji_winter.glb"
+    }
+  },
+  {
+    "location": "Indonesia",
+    "location_slug": "indonesia",
+    "stage_name": "Cisolok",
+    "stage_slug": "cisolok",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18902.2,
+    "road_type": "mud",
+    "blend": "assets/custom/tracks/indonesia/cisolok/cisolok.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/indonesia/cisolok/cisolok_spring.glb",
+      "summer": "assets/custom/tracks/indonesia/cisolok/cisolok_summer.glb",
+      "autumn": "assets/custom/tracks/indonesia/cisolok/cisolok_autumn.glb",
+      "winter": "assets/custom/tracks/indonesia/cisolok/cisolok_winter.glb"
+    }
+  },
+  {
+    "location": "Indonesia",
+    "location_slug": "indonesia",
+    "stage_name": "Ranca Buaya",
+    "stage_slug": "ranca_buaya",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 19457.5,
+    "road_type": "mud",
+    "blend": "assets/custom/tracks/indonesia/ranca_buaya/ranca_buaya.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/indonesia/ranca_buaya/ranca_buaya_spring.glb",
+      "summer": "assets/custom/tracks/indonesia/ranca_buaya/ranca_buaya_summer.glb",
+      "autumn": "assets/custom/tracks/indonesia/ranca_buaya/ranca_buaya_autumn.glb",
+      "winter": "assets/custom/tracks/indonesia/ranca_buaya/ranca_buaya_winter.glb"
+    }
+  },
+  {
+    "location": "Indonesia",
+    "location_slug": "indonesia",
+    "stage_name": "Pameungpeuk",
+    "stage_slug": "pameungpeuk",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18676.6,
+    "road_type": "mud",
+    "blend": "assets/custom/tracks/indonesia/pameungpeuk/pameungpeuk.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/indonesia/pameungpeuk/pameungpeuk_spring.glb",
+      "summer": "assets/custom/tracks/indonesia/pameungpeuk/pameungpeuk_summer.glb",
+      "autumn": "assets/custom/tracks/indonesia/pameungpeuk/pameungpeuk_autumn.glb",
+      "winter": "assets/custom/tracks/indonesia/pameungpeuk/pameungpeuk_winter.glb"
+    }
+  },
+  {
+    "location": "Indonesia",
+    "location_slug": "indonesia",
+    "stage_name": "Kamojang",
+    "stage_slug": "kamojang",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18662.6,
+    "road_type": "mud",
+    "blend": "assets/custom/tracks/indonesia/kamojang/kamojang.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/indonesia/kamojang/kamojang_spring.glb",
+      "summer": "assets/custom/tracks/indonesia/kamojang/kamojang_summer.glb",
+      "autumn": "assets/custom/tracks/indonesia/kamojang/kamojang_autumn.glb",
+      "winter": "assets/custom/tracks/indonesia/kamojang/kamojang_winter.glb"
+    }
+  },
+  {
+    "location": "Indonesia",
+    "location_slug": "indonesia",
+    "stage_name": "Kabeana Island (Free Roam)",
+    "stage_slug": "kabeana_island",
+    "is_free_roam": true,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 19570.6,
+    "road_type": "mud",
+    "blend": "assets/custom/tracks/indonesia/kabeana_island/kabeana_island.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/indonesia/kabeana_island/kabeana_island_spring.glb",
+      "summer": "assets/custom/tracks/indonesia/kabeana_island/kabeana_island_summer.glb",
+      "autumn": "assets/custom/tracks/indonesia/kabeana_island/kabeana_island_autumn.glb",
+      "winter": "assets/custom/tracks/indonesia/kabeana_island/kabeana_island_winter.glb"
+    }
+  },
+  {
+    "location": "Australia",
+    "location_slug": "australia",
+    "stage_name": "Gum Scrub",
+    "stage_slug": "gum_scrub",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18673.6,
+    "road_type": "red_dirt",
+    "blend": "assets/custom/tracks/australia/gum_scrub/gum_scrub.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/australia/gum_scrub/gum_scrub_spring.glb",
+      "summer": "assets/custom/tracks/australia/gum_scrub/gum_scrub_summer.glb",
+      "autumn": "assets/custom/tracks/australia/gum_scrub/gum_scrub_autumn.glb",
+      "winter": "assets/custom/tracks/australia/gum_scrub/gum_scrub_winter.glb"
+    }
+  },
+  {
+    "location": "Australia",
+    "location_slug": "australia",
+    "stage_name": "Toorooka",
+    "stage_slug": "toorooka",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18696.0,
+    "road_type": "red_dirt",
+    "blend": "assets/custom/tracks/australia/toorooka/toorooka.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/australia/toorooka/toorooka_spring.glb",
+      "summer": "assets/custom/tracks/australia/toorooka/toorooka_summer.glb",
+      "autumn": "assets/custom/tracks/australia/toorooka/toorooka_autumn.glb",
+      "winter": "assets/custom/tracks/australia/toorooka/toorooka_winter.glb"
+    }
+  },
+  {
+    "location": "Australia",
+    "location_slug": "australia",
+    "stage_name": "Nulla Nulla",
+    "stage_slug": "nulla_nulla",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18657.6,
+    "road_type": "red_dirt",
+    "blend": "assets/custom/tracks/australia/nulla_nulla/nulla_nulla.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/australia/nulla_nulla/nulla_nulla_spring.glb",
+      "summer": "assets/custom/tracks/australia/nulla_nulla/nulla_nulla_summer.glb",
+      "autumn": "assets/custom/tracks/australia/nulla_nulla/nulla_nulla_autumn.glb",
+      "winter": "assets/custom/tracks/australia/nulla_nulla/nulla_nulla_winter.glb"
+    }
+  },
+  {
+    "location": "Australia",
+    "location_slug": "australia",
+    "stage_name": "Comara Canyon",
+    "stage_slug": "comara_canyon",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 19527.1,
+    "road_type": "red_dirt",
+    "blend": "assets/custom/tracks/australia/comara_canyon/comara_canyon.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/australia/comara_canyon/comara_canyon_spring.glb",
+      "summer": "assets/custom/tracks/australia/comara_canyon/comara_canyon_summer.glb",
+      "autumn": "assets/custom/tracks/australia/comara_canyon/comara_canyon_autumn.glb",
+      "winter": "assets/custom/tracks/australia/comara_canyon/comara_canyon_winter.glb"
+    }
+  },
+  {
+    "location": "Australia",
+    "location_slug": "australia",
+    "stage_name": "Lake Lucernia",
+    "stage_slug": "lake_lucernia",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 16836.5,
+    "road_type": "red_dirt",
+    "blend": "assets/custom/tracks/australia/lake_lucernia/lake_lucernia.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/australia/lake_lucernia/lake_lucernia_spring.glb",
+      "summer": "assets/custom/tracks/australia/lake_lucernia/lake_lucernia_summer.glb",
+      "autumn": "assets/custom/tracks/australia/lake_lucernia/lake_lucernia_autumn.glb",
+      "winter": "assets/custom/tracks/australia/lake_lucernia/lake_lucernia_winter.glb"
+    }
+  },
+  {
+    "location": "Australia",
+    "location_slug": "australia",
+    "stage_name": "Wombamurra",
+    "stage_slug": "wombamurra",
+    "is_free_roam": false,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18664.4,
+    "road_type": "red_dirt",
+    "blend": "assets/custom/tracks/australia/wombamurra/wombamurra.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/australia/wombamurra/wombamurra_spring.glb",
+      "summer": "assets/custom/tracks/australia/wombamurra/wombamurra_summer.glb",
+      "autumn": "assets/custom/tracks/australia/wombamurra/wombamurra_autumn.glb",
+      "winter": "assets/custom/tracks/australia/wombamurra/wombamurra_winter.glb"
+    }
+  },
+  {
+    "location": "Australia",
+    "location_slug": "australia",
+    "stage_name": "Comara (Free Roam)",
+    "stage_slug": "comara",
+    "is_free_roam": true,
+    "closed_circuit": false,
+    "stage_parts": 5,
+    "lap_length_m": 18691.5,
+    "road_type": "red_dirt",
+    "blend": "assets/custom/tracks/australia/comara/comara.blend",
+    "seasons": {
+      "spring": "assets/custom/tracks/australia/comara/comara_spring.glb",
+      "summer": "assets/custom/tracks/australia/comara/comara_summer.glb",
+      "autumn": "assets/custom/tracks/australia/comara/comara_autumn.glb",
+      "winter": "assets/custom/tracks/australia/comara/comara_winter.glb"
+    }
+  }
+]

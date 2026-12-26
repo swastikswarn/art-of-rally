@@ -1,0 +1,25 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://src/race/RaceScene.gd" id="1_race"]
+[ext_resource type="Script" path="res://src/race/RallyCamera.gd" id="2_cam"]
+[ext_resource type="PackedScene" path="res://src/ui/RaceHUD.tscn" id="3_hud"]
+
+[node name="RaceScene" type="Node3D"]
+process_mode = 3
+script = ExtResource("1_race")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+
+[node name="SunLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.743145, -0.448096, 0.496923, 0, 0.743145, 0.669131, -0.669131, -0.497261, 0.552264, 0, 40, 0)
+shadow_enabled = true
+directional_shadow_max_distance = 160.0
+
+[node name="RallyCamera" type="Camera3D" parent="."]
+process_mode = 1
+fov = 48.0
+far = 1800.0
+script = ExtResource("2_cam")
+
+[node name="RaceHUD" parent="." instance=ExtResource("3_hud")]
+process_mode = 3

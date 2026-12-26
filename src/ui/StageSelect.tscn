@@ -1,0 +1,309 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://src/ui/StageSelect.gd" id="1_ss"]
+
+[sub_resource type="StyleBoxFlat" id="StylePanel"]
+bg_color = Color(0.10, 0.12, 0.15, 0.88)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 1, 1, 0.14)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+content_margin_left = 26.0
+content_margin_top = 24.0
+content_margin_right = 26.0
+content_margin_bottom = 24.0
+
+[sub_resource type="StyleBoxFlat" id="StyleInnerCard"]
+bg_color = Color(0.06, 0.08, 0.10, 0.56)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 1, 1, 0.10)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+content_margin_left = 14.0
+content_margin_top = 10.0
+content_margin_right = 14.0
+content_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxFlat" id="StyleTag"]
+bg_color = Color(0.07, 0.09, 0.11, 0.82)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+content_margin_left = 14.0
+content_margin_top = 7.0
+content_margin_right = 14.0
+content_margin_bottom = 7.0
+
+[sub_resource type="Environment" id="Environment_Prev"]
+background_mode = 1
+background_color = Color(0.90, 0.80, 0.70, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.85, 0.85, 0.9, 1)
+ambient_light_energy = 0.50
+tonemap_mode = 4
+
+[node name="StageSelect" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ss")
+
+[node name="Bg" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.08, 0.10, 0.13, 1)
+
+[node name="Header" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 64.0
+offset_top = 34.0
+offset_right = -64.0
+offset_bottom = 86.0
+grow_horizontal = 2
+
+[node name="TitleBox" type="VBoxContainer" parent="Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 2
+
+[node name="ModeLabel" type="Label" parent="Header/TitleBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+theme_override_colors/font_color = Color(0.98, 0.96, 0.92, 1)
+text = "custom rally  /  select stage & season"
+
+[node name="SubLabel" type="Label" parent="Header/TitleBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.95, 0.75, 0.26, 0.85)
+text = "step 1 of 2  •  8 locations  •  56 closed circuits  •  4 seasons"
+
+[node name="BackBtn" type="Button" parent="Header"]
+custom_minimum_size = Vector2(140, 42)
+layout_mode = 2
+text = "← home"
+
+[node name="LocTabs" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 64.0
+offset_top = 104.0
+offset_right = -64.0
+offset_bottom = 150.0
+grow_horizontal = 2
+theme_override_constants/separation = 10
+
+[node name="StageList" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 176.0
+offset_right = 560.0
+offset_bottom = 960.0
+theme_override_constants/separation = 10
+
+[node name="DetailCard" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 592.0
+offset_top = 176.0
+offset_right = -64.0
+offset_bottom = -74.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StylePanel")
+
+[node name="HBox" type="HBoxContainer" parent="DetailCard"]
+layout_mode = 2
+theme_override_constants/separation = 28
+
+[node name="LeftCol" type="VBoxContainer" parent="DetailCard/HBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.38
+theme_override_constants/separation = 14
+
+[node name="PreviewContainer" type="SubViewportContainer" parent="DetailCard/HBox/LeftCol"]
+custom_minimum_size = Vector2(0, 480)
+layout_mode = 2
+size_flags_vertical = 3
+stretch = true
+
+[node name="SubViewport" type="SubViewport" parent="DetailCard/HBox/LeftCol/PreviewContainer"]
+handle_input_locally = false
+msaa_3d = 2
+size = Vector2i(660, 480)
+render_target_update_mode = 4
+
+[node name="PreviewWorld" type="Node3D" parent="DetailCard/HBox/LeftCol/PreviewContainer/SubViewport"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="DetailCard/HBox/LeftCol/PreviewContainer/SubViewport/PreviewWorld"]
+environment = SubResource("Environment_Prev")
+
+[node name="Sun" type="DirectionalLight3D" parent="DetailCard/HBox/LeftCol/PreviewContainer/SubViewport/PreviewWorld"]
+transform = Transform3D(0.743145, -0.448096, 0.496923, 0, 0.743145, 0.669131, -0.669131, -0.497261, 0.552264, 0, 40, 0)
+light_energy = 1.4
+
+[node name="PreviewCam" type="Camera3D" parent="DetailCard/HBox/LeftCol/PreviewContainer/SubViewport/PreviewWorld"]
+fov = 38.0
+far = 4500.0
+
+[node name="TagPanel" type="PanelContainer" parent="DetailCard/HBox/LeftCol/PreviewContainer"]
+layout_mode = 2
+offset_left = 14.0
+offset_top = 14.0
+offset_right = 380.0
+offset_bottom = 48.0
+theme_override_styles/panel = SubResource("StyleTag")
+
+[node name="StageTag" type="Label" parent="DetailCard/HBox/LeftCol/PreviewContainer/TagPanel"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "finland / noormarkku — autumn"
+
+[node name="SeasonLbl" type="Label" parent="DetailCard/HBox/LeftCol"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(0.97, 0.95, 0.91, 0.65)
+text = "season & terrain palette"
+
+[node name="SeasonRow" type="HBoxContainer" parent="DetailCard/HBox/LeftCol"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="RightCol" type="VBoxContainer" parent="DetailCard/HBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 12
+
+[node name="RouteLbl" type="Label" parent="DetailCard/HBox/RightCol"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(0.97, 0.95, 0.91, 0.65)
+text = "circuit layout & distance"
+
+[node name="MinimapCard" type="PanelContainer" parent="DetailCard/HBox/RightCol"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleInnerCard")
+
+[node name="HBox" type="HBoxContainer" parent="DetailCard/HBox/RightCol/MinimapCard"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="MinimapDraw" type="Control" parent="DetailCard/HBox/RightCol/MinimapCard/HBox"]
+custom_minimum_size = Vector2(156, 114)
+layout_mode = 2
+
+[node name="InfoVBox" type="VBoxContainer" parent="DetailCard/HBox/RightCol/MinimapCard/HBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="InfoLabel" type="Label" parent="DetailCard/HBox/RightCol/MinimapCard/HBox/InfoVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "1.19 km / lap"
+
+[node name="ElevDraw" type="Control" parent="DetailCard/HBox/RightCol/MinimapCard/HBox/InfoVBox"]
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+
+[node name="SurfaceLbl" type="Label" parent="DetailCard/HBox/RightCol"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(0.97, 0.95, 0.91, 0.65)
+text = "surface: gravel"
+
+[node name="SurfaceBarBg" type="ColorRect" parent="DetailCard/HBox/RightCol"]
+custom_minimum_size = Vector2(0, 8)
+layout_mode = 2
+color = Color(1, 1, 1, 0.12)
+
+[node name="SurfaceFill" type="ColorRect" parent="DetailCard/HBox/RightCol/SurfaceBarBg"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.84, 0.65, 0.42, 1)
+
+[node name="LapsLbl" type="Label" parent="DetailCard/HBox/RightCol"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(0.97, 0.95, 0.91, 0.65)
+text = "laps"
+
+[node name="LapsRow" type="HBoxContainer" parent="DetailCard/HBox/RightCol"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="DirLbl" type="Label" parent="DetailCard/HBox/RightCol"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(0.97, 0.95, 0.91, 0.65)
+text = "direction"
+
+[node name="DirRow" type="HBoxContainer" parent="DetailCard/HBox/RightCol"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="WeatherLbl" type="Label" parent="DetailCard/HBox/RightCol"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(0.97, 0.95, 0.91, 0.65)
+text = "weather & time of day"
+
+[node name="WeatherRow" type="HBoxContainer" parent="DetailCard/HBox/RightCol"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Spacer" type="Control" parent="DetailCard/HBox/RightCol"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="NextBtn" type="Button" parent="DetailCard/HBox/RightCol"]
+custom_minimum_size = Vector2(0, 58)
+layout_mode = 2
+theme_override_font_sizes/font_size = 21
+text = "continue to garage  →"
+
+[node name="HintsBar" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -760.0
+offset_top = -50.0
+offset_right = -64.0
+offset_bottom = -20.0
+grow_horizontal = 0
+grow_vertical = 0
+horizontal_alignment = 2
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.97, 0.95, 0.91, 0.72)
+text = "q/e or lb/rb switch country   •   enter / A confirm   •   esc / B back"

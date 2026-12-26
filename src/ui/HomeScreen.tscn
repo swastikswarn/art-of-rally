@@ -1,0 +1,356 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://src/ui/HomeScreen.gd" id="1_home"]
+
+[sub_resource type="Environment" id="Environment_Home"]
+background_mode = 1
+background_color = Color(0.90, 0.80, 0.70, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.90, 0.82, 0.74, 1)
+ambient_light_energy = 0.45
+tonemap_mode = 4
+fog_enabled = true
+fog_light_color = Color(0.90, 0.80, 0.70, 1)
+fog_depth_begin = 95.0
+fog_depth_end = 560.0
+
+[sub_resource type="Gradient" id="GradLeftScrim"]
+colors = PackedColorArray(0.06, 0.08, 0.1, 0.78, 0.06, 0.08, 0.1, 0.42, 0.06, 0.08, 0.1, 0)
+offsets = PackedFloat32Array(0, 0.48, 1)
+
+[sub_resource type="GradientTexture2D" id="TexLeftScrim"]
+gradient = SubResource("GradLeftScrim")
+width = 960
+height = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBtnNormal"]
+bg_color = Color(0.06, 0.08, 0.1, 0.0)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+content_margin_left = 18.0
+content_margin_top = 11.0
+content_margin_right = 20.0
+content_margin_bottom = 11.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBtnFocus"]
+bg_color = Color(0.97, 0.95, 0.91, 0.97)
+border_width_left = 3
+border_color = Color(0.95, 0.75, 0.26, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+content_margin_left = 28.0
+content_margin_top = 12.0
+content_margin_right = 22.0
+content_margin_bottom = 12.0
+
+[sub_resource type="StyleBoxFlat" id="StyleCard"]
+bg_color = Color(0.08, 0.10, 0.13, 0.80)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 1, 1, 0.16)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+content_margin_left = 24.0
+content_margin_top = 16.0
+content_margin_right = 24.0
+content_margin_bottom = 16.0
+
+[node name="HomeScreen" type="Node3D"]
+script = ExtResource("1_home")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_Home")
+
+[node name="SunLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.743145, -0.448096, 0.496923, 0, 0.743145, 0.669131, -0.669131, -0.497261, 0.552264, 0, 40, 0)
+light_color = Color(1, 0.80, 0.54, 1)
+light_energy = 1.55
+shadow_enabled = true
+
+[node name="Backdrop3D" type="Node3D" parent="."]
+
+[node name="Cam" type="Camera3D" parent="Backdrop3D"]
+fov = 42.0
+far = 1800.0
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="LeftScrim" type="TextureRect" parent="UI"]
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_right = 960.0
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("TexLeftScrim")
+expand_mode = 1
+
+[node name="LogoTitle" type="Label" parent="UI"]
+offset_left = 92.0
+offset_top = 72.0
+offset_right = 760.0
+offset_bottom = 158.0
+theme_override_font_sizes/font_size = 66
+theme_override_colors/font_color = Color(0.98, 0.96, 0.92, 1)
+text = "art of rally"
+
+[node name="Stripes" type="HBoxContainer" parent="UI"]
+offset_left = 94.0
+offset_top = 156.0
+offset_right = 260.0
+offset_bottom = 162.0
+theme_override_constants/separation = 6
+
+[node name="Red" type="ColorRect" parent="UI/Stripes"]
+custom_minimum_size = Vector2(60, 4)
+layout_mode = 2
+color = Color(0.91, 0.28, 0.24, 1)
+
+[node name="Yellow" type="ColorRect" parent="UI/Stripes"]
+custom_minimum_size = Vector2(36, 4)
+layout_mode = 2
+color = Color(0.95, 0.75, 0.26, 1)
+
+[node name="Blue" type="ColorRect" parent="UI/Stripes"]
+custom_minimum_size = Vector2(24, 4)
+layout_mode = 2
+color = Color(0.23, 0.51, 0.84, 1)
+
+[node name="InfoStack" type="VBoxContainer" parent="UI"]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -520.0
+offset_top = 72.0
+offset_right = -64.0
+offset_bottom = 260.0
+grow_horizontal = 0
+theme_override_constants/separation = 12
+
+[node name="DailyCard" type="PanelContainer" parent="UI/InfoStack"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleCard")
+
+[node name="VBox" type="VBoxContainer" parent="UI/InfoStack/DailyCard"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Kicker" type="Label" parent="UI/InfoStack/DailyCard/VBox"]
+layout_mode = 2
+horizontal_alignment = 2
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(0.95, 0.75, 0.26, 1)
+text = "daily event — group b"
+
+[node name="ValLabel" type="Label" parent="UI/InfoStack/DailyCard/VBox"]
+layout_mode = 2
+horizontal_alignment = 2
+theme_override_font_sizes/font_size = 19
+text = "finland / noormarkku • autumn"
+
+[node name="ProfileCard" type="PanelContainer" parent="UI/InfoStack"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleCard")
+
+[node name="VBox" type="VBoxContainer" parent="UI/InfoStack/ProfileCard"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Kicker" type="Label" parent="UI/InfoStack/ProfileCard/VBox"]
+layout_mode = 2
+horizontal_alignment = 2
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(0.30, 0.88, 0.48, 1)
+text = "driver career"
+
+[node name="ProfileVal" type="Label" parent="UI/InfoStack/ProfileCard/VBox"]
+layout_mode = 2
+horizontal_alignment = 2
+theme_override_font_sizes/font_size = 16
+text = "15 / 66 cars unlocked"
+
+[node name="MenuPanel" type="Control" parent="UI"]
+offset_left = 92.0
+offset_top = 232.0
+offset_right = 472.0
+offset_bottom = 860.0
+
+[node name="MenuVBox" type="VBoxContainer" parent="UI/MenuPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 10
+
+[node name="CareerBtn" type="Button" parent="UI/MenuPanel/MenuVBox"]
+layout_mode = 2
+alignment = 0
+theme_override_font_sizes/font_size = 23
+theme_override_colors/font_color = Color(0.97, 0.95, 0.91, 0.92)
+theme_override_colors/font_focus_color = Color(0.10, 0.12, 0.14, 1)
+theme_override_colors/font_hover_color = Color(0.10, 0.12, 0.14, 1)
+theme_override_styles/normal = SubResource("StyleBtnNormal")
+theme_override_styles/hover = SubResource("StyleBtnFocus")
+theme_override_styles/focus = SubResource("StyleBtnFocus")
+text = "career  —  1967–1999"
+
+[node name="TimeAttackBtn" type="Button" parent="UI/MenuPanel/MenuVBox"]
+layout_mode = 2
+alignment = 0
+theme_override_font_sizes/font_size = 23
+theme_override_colors/font_color = Color(0.97, 0.95, 0.91, 0.92)
+theme_override_colors/font_focus_color = Color(0.10, 0.12, 0.14, 1)
+theme_override_colors/font_hover_color = Color(0.10, 0.12, 0.14, 1)
+theme_override_styles/normal = SubResource("StyleBtnNormal")
+theme_override_styles/hover = SubResource("StyleBtnFocus")
+theme_override_styles/focus = SubResource("StyleBtnFocus")
+text = "time attack"
+
+[node name="CustomRallyBtn" type="Button" parent="UI/MenuPanel/MenuVBox"]
+layout_mode = 2
+alignment = 0
+theme_override_font_sizes/font_size = 23
+theme_override_colors/font_color = Color(0.97, 0.95, 0.91, 0.92)
+theme_override_colors/font_focus_color = Color(0.10, 0.12, 0.14, 1)
+theme_override_colors/font_hover_color = Color(0.10, 0.12, 0.14, 1)
+theme_override_styles/normal = SubResource("StyleBtnNormal")
+theme_override_styles/hover = SubResource("StyleBtnFocus")
+theme_override_styles/focus = SubResource("StyleBtnFocus")
+text = "custom rally"
+
+[node name="FreeRoamBtn" type="Button" parent="UI/MenuPanel/MenuVBox"]
+layout_mode = 2
+alignment = 0
+theme_override_font_sizes/font_size = 23
+theme_override_colors/font_color = Color(0.97, 0.95, 0.91, 0.92)
+theme_override_colors/font_focus_color = Color(0.10, 0.12, 0.14, 1)
+theme_override_colors/font_hover_color = Color(0.10, 0.12, 0.14, 1)
+theme_override_styles/normal = SubResource("StyleBtnNormal")
+theme_override_styles/hover = SubResource("StyleBtnFocus")
+theme_override_styles/focus = SubResource("StyleBtnFocus")
+text = "free roam"
+
+[node name="DailyBtn" type="Button" parent="UI/MenuPanel/MenuVBox"]
+layout_mode = 2
+alignment = 0
+theme_override_font_sizes/font_size = 23
+theme_override_colors/font_color = Color(0.97, 0.95, 0.91, 0.92)
+theme_override_colors/font_focus_color = Color(0.10, 0.12, 0.14, 1)
+theme_override_colors/font_hover_color = Color(0.10, 0.12, 0.14, 1)
+theme_override_styles/normal = SubResource("StyleBtnNormal")
+theme_override_styles/hover = SubResource("StyleBtnFocus")
+theme_override_styles/focus = SubResource("StyleBtnFocus")
+text = "daily rally"
+
+[node name="GarageBtn" type="Button" parent="UI/MenuPanel/MenuVBox"]
+layout_mode = 2
+alignment = 0
+theme_override_font_sizes/font_size = 23
+theme_override_colors/font_color = Color(0.97, 0.95, 0.91, 0.92)
+theme_override_colors/font_focus_color = Color(0.10, 0.12, 0.14, 1)
+theme_override_colors/font_hover_color = Color(0.10, 0.12, 0.14, 1)
+theme_override_styles/normal = SubResource("StyleBtnNormal")
+theme_override_styles/hover = SubResource("StyleBtnFocus")
+theme_override_styles/focus = SubResource("StyleBtnFocus")
+text = "garage"
+
+[node name="OptionsBtn" type="Button" parent="UI/MenuPanel/MenuVBox"]
+layout_mode = 2
+alignment = 0
+theme_override_font_sizes/font_size = 23
+theme_override_colors/font_color = Color(0.97, 0.95, 0.91, 0.92)
+theme_override_colors/font_focus_color = Color(0.10, 0.12, 0.14, 1)
+theme_override_colors/font_hover_color = Color(0.10, 0.12, 0.14, 1)
+theme_override_styles/normal = SubResource("StyleBtnNormal")
+theme_override_styles/hover = SubResource("StyleBtnFocus")
+theme_override_styles/focus = SubResource("StyleBtnFocus")
+text = "options"
+
+[node name="QuitBtn" type="Button" parent="UI/MenuPanel/MenuVBox"]
+layout_mode = 2
+alignment = 0
+theme_override_font_sizes/font_size = 23
+theme_override_colors/font_color = Color(0.97, 0.95, 0.91, 0.92)
+theme_override_colors/font_focus_color = Color(0.10, 0.12, 0.14, 1)
+theme_override_colors/font_hover_color = Color(0.10, 0.12, 0.14, 1)
+theme_override_styles/normal = SubResource("StyleBtnNormal")
+theme_override_styles/hover = SubResource("StyleBtnFocus")
+theme_override_styles/focus = SubResource("StyleBtnFocus")
+text = "quit"
+
+[node name="OptionsPanel" type="PanelContainer" parent="UI"]
+visible = false
+offset_left = 540.0
+offset_top = 240.0
+offset_right = 1040.0
+offset_bottom = 590.0
+theme_override_styles/panel = SubResource("StyleCard")
+
+[node name="VBox" type="VBoxContainer" parent="UI/OptionsPanel"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="OptTitle" type="Label" parent="UI/OptionsPanel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+theme_override_colors/font_color = Color(0.95, 0.75, 0.26, 1)
+text = "options & assists"
+
+[node name="GearboxBtn" type="Button" parent="UI/OptionsPanel/VBox"]
+custom_minimum_size = Vector2(0, 46)
+layout_mode = 2
+text = "transmission: automatic"
+
+[node name="TcBtn" type="Button" parent="UI/OptionsPanel/VBox"]
+custom_minimum_size = Vector2(0, 46)
+layout_mode = 2
+text = "traction control: off"
+
+[node name="UnlockBtn" type="Button" parent="UI/OptionsPanel/VBox"]
+custom_minimum_size = Vector2(0, 46)
+layout_mode = 2
+text = "unlock all 66 cars: off"
+
+[node name="CloseOptBtn" type="Button" parent="UI/OptionsPanel/VBox"]
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+text = "close"
+
+[node name="FooterLabel" type="Label" parent="UI"]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 92.0
+offset_top = -54.0
+offset_right = 900.0
+offset_bottom = -22.0
+grow_vertical = 0
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(0.97, 0.95, 0.91, 0.74)
+text = "golden era edition  •  66 vehicles  •  56 stages (14+ km)  •  4 seasons"
+
+[node name="HintsLabel" type="Label" parent="UI"]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -640.0
+offset_top = -54.0
+offset_right = -64.0
+offset_bottom = -22.0
+grow_horizontal = 0
+grow_vertical = 0
+horizontal_alignment = 2
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(0.97, 0.95, 0.91, 0.80)
+text = "enter / A select   •   Y options   •   esc / B back"

@@ -1,0 +1,213 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+    
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1920px; height: 1080px; overflow: hidden;
+    font-family: 'Avenir Next', 'Helvetica Neue', 'SF Pro Display', -apple-system, sans-serif;
+    color: #f7f4ec;
+    -webkit-font-smoothing: antialiased;
+    user-select: none;
+  }
+  .bg {
+    position: absolute; inset: 0;
+    width: 1920px; height: 1080px;
+    object-fit: cover;
+    z-index: 0;
+  }
+  .vignette {
+    position: absolute; inset: 0; z-index: 1;
+    background: linear-gradient(90deg, rgba(16,20,24,0.68) 0%, rgba(16,20,24,0.34) 45%, rgba(16,20,24,0.08) 100%);
+  }
+  .layer { position: relative; z-index: 2; width: 100%; height: 100%; }
+  .hint-bar {
+    position: absolute; bottom: 38px; right: 56px;
+    display: flex; gap: 28px; align-items: center;
+    font-size: 16px; letter-spacing: 0.10em; text-transform: lowercase;
+    color: rgba(247,244,236,0.85);
+  }
+  .key {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-width: 28px; height: 28px; padding: 0 8px;
+    border: 1.5px solid rgba(247,244,236,0.75); border-radius: 5px;
+    font-size: 13px; font-weight: 600; margin-right: 8px;
+    background: rgba(20,24,28,0.45);
+  }
+
+    .vignette {
+      background: radial-gradient(circle at 54% 48%, rgba(16,20,24,0.05) 20%, rgba(16,20,24,0.68) 90%);
+    }
+    .header {
+      position: absolute; top: 44px; left: 72px; right: 72px;
+      display: flex; justify-content: space-between; align-items: baseline;
+    }
+    .crumb { font-size: 30px; font-weight: 300; letter-spacing: 0.16em; text-transform: lowercase; }
+    .crumb strong { font-weight: 600; color: #f2be42; }
+
+    .group-tabs {
+      position: absolute; top: 108px; left: 72px;
+      display: flex; gap: 8px;
+    }
+    .gtab {
+      padding: 10px 18px; border-radius: 4px;
+      background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12);
+      font-size: 14px; letter-spacing: 0.15em; text-transform: lowercase; color: rgba(247,244,236,0.75);
+    }
+    .gtab.active { background: #f7f4ec; color: #1a1f24; font-weight: 700; }
+
+    /* Unlock Banner Notification */
+    .unlock-toast {
+      position: absolute; top: 102px; right: 72px;
+      background: rgba(22,26,32,0.88); backdrop-filter: blur(12px);
+      border: 1.5px solid #f2be42; border-radius: 8px;
+      padding: 16px 26px; display: flex; align-items: center; gap: 18px;
+      box-shadow: 0 18px 40px rgba(0,0,0,0.45);
+    }
+    .unlock-icon {
+      width: 44px; height: 44px; border-radius: 50%;
+      background: rgba(242,190,66,0.18); border: 1.5px solid #f2be42;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .unlock-kicker { font-size: 11px; letter-spacing: 0.22em; color: #f2be42; text-transform: lowercase; font-weight: 600; }
+    .unlock-name { font-size: 20px; letter-spacing: 0.10em; text-transform: lowercase; margin-top: 2px; font-weight: 600; }
+
+    /* Right Spec Panel */
+    .spec-panel {
+      position: absolute; top: 225px; right: 72px; width: 390px;
+      background: rgba(20,24,29,0.78); backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.14); border-radius: 8px;
+      padding: 26px 28px;
+    }
+    .car-era { font-size: 12px; letter-spacing: 0.22em; color: #f2be42; text-transform: lowercase; }
+    .car-title { font-size: 32px; font-weight: 600; letter-spacing: 0.10em; text-transform: lowercase; margin-top: 4px; }
+    .car-desc { font-size: 14px; line-height: 1.55; color: rgba(247,244,236,0.76); margin: 12px 0 20px; text-transform: lowercase; }
+    .stat-row { margin-bottom: 13px; }
+    .stat-top { display: flex; justify-content: space-between; font-size: 13px; letter-spacing: 0.14em; text-transform: lowercase; margin-bottom: 6px; }
+    .stat-bar { height: 6px; background: rgba(255,255,255,0.12); border-radius: 3px; overflow: hidden; }
+    .stat-fill { height: 100%; background: #f2be42; border-radius: 3px; }
+
+    .livery-row { display: flex; gap: 10px; margin-top: 18px; align-items: center; }
+    .swatch { width: 28px; height: 28px; border-radius: 50%; border: 2px solid rgba(255,255,255,0.25); }
+    .swatch.active { border-color: #ffffff; transform: scale(1.16); box-shadow: 0 0 0 2px #f2be42; }
+
+    .start-race-btn {
+      margin-top: 22px; padding: 15px 20px; border-radius: 5px; text-align: center;
+      background: #4cd97b; color: #122017; font-size: 18px; font-weight: 700;
+      letter-spacing: 0.16em; text-transform: lowercase;
+    }
+
+    /* Bottom Car Carousel showing Unlocked + Locked Cars */
+    .carousel {
+      position: absolute; bottom: 86px; left: 72px; right: 72px;
+      display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px;
+    }
+    .car-card {
+      background: rgba(20,24,29,0.78); border: 1.5px solid rgba(255,255,255,0.14);
+      border-radius: 6px; padding: 16px 18px; position: relative;
+    }
+    .car-card.active {
+      background: rgba(247,244,236,0.95); color: #1a1f24;
+      border-color: #f2be42; transform: translateY(-6px);
+      box-shadow: 0 12px 28px rgba(0,0,0,0.35);
+    }
+    .car-card.locked {
+      background: rgba(16,19,24,0.68); border-style: dashed;
+      border-color: rgba(255,255,255,0.20); color: rgba(247,244,236,0.45);
+    }
+    .c-name { font-size: 17px; font-weight: 600; letter-spacing: 0.08em; text-transform: lowercase; }
+    .c-sub { font-size: 12px; letter-spacing: 0.12em; opacity: 0.72; margin-top: 5px; text-transform: lowercase; }
+    .lock-badge {
+      position: absolute; top: 14px; right: 14px;
+      display: flex; align-items: center; gap: 5px; font-size: 11px; color: #f2be42;
+    }
+    </style></head><body>
+      <img class="bg" src="file:///Users/swastik/Documents/art of rally/renders/_bg_garage.png" />
+      <div class="vignette"></div>
+      <div class="layer">
+        <div class="header">
+          <div class="crumb">finland / noormarkku &nbsp;/&nbsp; <strong>select car</strong></div>
+        </div>
+
+        <div class="group-tabs">
+          <div class="gtab">group 2</div>
+          <div class="gtab">group 3</div>
+          <div class="gtab">group 4</div>
+          <div class="gtab active">group b (11 / 17)</div>
+          <div class="gtab">group s</div>
+          <div class="gtab">group a</div>
+          <div class="gtab">bonus</div>
+        </div>
+
+        <div class="unlock-toast">
+          <div class="unlock-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f2be42" stroke-width="2.2">
+              <path d="M12 2l2.9 6.2L22 9.2l-5 4.9 1.2 6.9L12 17.8 5.8 21l1.2-6.9-5-4.9 7.1-1z"/>
+            </svg>
+          </div>
+          <div>
+            <div class="unlock-kicker">new vehicle unlocked</div>
+            <div class="unlock-name">das hammer v2 — group b</div>
+          </div>
+        </div>
+
+        <div class="spec-panel">
+          <div class="car-era">1985 • group b • awd</div>
+          <div class="car-title">das hammer v2</div>
+          <div class="car-desc">short-wheelbase winged monster built for the peak of 1980s rallying. massive turbo surge and snowplow front aero.</div>
+
+          <div class="stat-row"><div class="stat-top"><span>power</span><span>470 hp</span></div><div class="stat-bar"><div class="stat-fill" style="width:92%"></div></div></div>
+          <div class="stat-row"><div class="stat-top"><span>weight</span><span>1090 kg</span></div><div class="stat-bar"><div class="stat-fill" style="width:74%"></div></div></div>
+          <div class="stat-row"><div class="stat-top"><span>grip &amp; aero</span><span>high downforce</span></div><div class="stat-bar"><div class="stat-fill" style="width:86%"></div></div></div>
+
+          <div class="livery-row">
+            <span style="font-size:12px;letter-spacing:0.16em;opacity:0.7;margin-right:6px;">livery</span>
+            <div class="swatch active" style="background: linear-gradient(135deg, #f0eee6 55%, #f2b814 55%);"></div>
+            <div class="swatch" style="background: linear-gradient(135deg, #f0eee6 55%, #d92b24 55%);"></div>
+            <div class="swatch" style="background: linear-gradient(135deg, #1f242b 55%, #f2b814 55%);"></div>
+            <div class="swatch" style="background: linear-gradient(135deg, #2157b8 55%, #f0eee6 55%);"></div>
+          </div>
+
+          <div class="start-race-btn">start rally stage</div>
+        </div>
+
+        <div class="carousel">
+          <div class="car-card">
+            <div class="c-name">das hammer v1</div>
+            <div class="c-sub">1981 • unlocked</div>
+          </div>
+          <div class="car-card active">
+            <div class="c-name">das hammer v2</div>
+            <div class="c-sub">1985 • just unlocked!</div>
+          </div>
+          <div class="car-card">
+            <div class="c-name">le 502</div>
+            <div class="c-sub">1985 • unlocked</div>
+          </div>
+          <div class="car-card">
+            <div class="c-name">the 4r6</div>
+            <div class="c-sub">1986 • unlocked</div>
+          </div>
+          <div class="car-card locked">
+            <div class="c-name">il gorilla 4s</div>
+            <div class="c-sub">win 1986 finland rally</div>
+            <div class="lock-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+              locked
+            </div>
+          </div>
+          <div class="car-card locked">
+            <div class="c-name">das uberspeedvan</div>
+            <div class="c-sub">reach 2,500 career km</div>
+            <div class="lock-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+              locked
+            </div>
+          </div>
+        </div>
+
+        <div class="hint-bar" style="bottom: 24px;">
+          <div><span class="key">a / d</span>browse cars</div>
+          <div><span class="key">w / s</span>livery</div>
+          <div><span class="key">enter</span>start race</div>
+        </div>
+      </div>
+    </body></html>

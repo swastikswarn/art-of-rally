@@ -1,0 +1,225 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+    
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1920px; height: 1080px; overflow: hidden;
+    font-family: 'Avenir Next', 'Helvetica Neue', 'SF Pro Display', -apple-system, sans-serif;
+    color: #f7f4ec;
+    -webkit-font-smoothing: antialiased;
+    user-select: none;
+  }
+  .bg {
+    position: absolute; inset: 0;
+    width: 1920px; height: 1080px;
+    object-fit: cover;
+    z-index: 0;
+  }
+  .vignette {
+    position: absolute; inset: 0; z-index: 1;
+    background: linear-gradient(90deg, rgba(16,20,24,0.68) 0%, rgba(16,20,24,0.34) 45%, rgba(16,20,24,0.08) 100%);
+  }
+  .layer { position: relative; z-index: 2; width: 100%; height: 100%; }
+  .hint-bar {
+    position: absolute; bottom: 38px; right: 56px;
+    display: flex; gap: 28px; align-items: center;
+    font-size: 16px; letter-spacing: 0.10em; text-transform: lowercase;
+    color: rgba(247,244,236,0.85);
+  }
+  .key {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-width: 28px; height: 28px; padding: 0 8px;
+    border: 1.5px solid rgba(247,244,236,0.75); border-radius: 5px;
+    font-size: 13px; font-weight: 600; margin-right: 8px;
+    background: rgba(20,24,28,0.45);
+  }
+
+    .vignette {
+      background: rgba(16, 20, 25, 0.72);
+      backdrop-filter: blur(8px);
+    }
+    .header {
+      position: absolute; top: 44px; left: 72px; right: 72px;
+      display: flex; justify-content: space-between; align-items: baseline;
+      border-bottom: 1px solid rgba(255,255,255,0.16); padding-bottom: 18px;
+    }
+    .crumb { font-size: 30px; font-weight: 300; letter-spacing: 0.16em; text-transform: lowercase; }
+    .crumb strong { font-weight: 600; color: #f2be42; }
+    .step-pill { font-size: 14px; letter-spacing: 0.18em; color: rgba(247,244,236,0.72); text-transform: lowercase; }
+
+    .loc-tabs {
+      position: absolute; top: 122px; left: 72px; right: 72px;
+      display: flex; gap: 10px;
+    }
+    .loc-tab {
+      flex: 1; text-align: center; padding: 12px 10px;
+      background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.10);
+      border-radius: 4px; font-size: 15px; letter-spacing: 0.14em; text-transform: lowercase;
+      color: rgba(247,244,236,0.72);
+    }
+    .loc-tab.active {
+      background: #f7f4ec; color: #1a1f24; font-weight: 600; border-color: #f7f4ec;
+    }
+
+    .stage-list {
+      position: absolute; top: 196px; left: 72px; width: 510px;
+      display: flex; flex-direction: column; gap: 9px;
+    }
+    .stage-row {
+      padding: 16px 22px; border-radius: 5px;
+      background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.08);
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .stage-row.active {
+      background: rgba(247,244,236,0.95); color: #1a1f24;
+      border-color: #f7f4ec; transform: translateX(8px);
+    }
+    .stage-name { font-size: 20px; letter-spacing: 0.10em; text-transform: lowercase; font-weight: 500; }
+    .stage-row.active .stage-name { font-weight: 700; }
+    .stage-meta { font-size: 13px; letter-spacing: 0.12em; opacity: 0.74; text-transform: lowercase; }
+
+    .detail-card {
+      position: absolute; top: 196px; left: 622px; right: 72px; bottom: 112px;
+      background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.14);
+      border-radius: 8px; padding: 28px 32px;
+      display: grid; grid-template-columns: 1.25fr 1fr; gap: 28px;
+    }
+    .preview-col { display: flex; flex-direction: column; gap: 16px; }
+    .main-thumb {
+      width: 100%; height: 370px; border-radius: 6px; overflow: hidden;
+      position: relative; border: 1px solid rgba(255,255,255,0.18);
+    }
+    .main-thumb img { width: 100%; height: 100%; object-fit: cover; }
+    .thumb-tag {
+      position: absolute; top: 14px; left: 14px;
+      background: rgba(18,22,26,0.78); padding: 6px 14px; border-radius: 4px;
+      font-size: 12px; letter-spacing: 0.16em; text-transform: lowercase;
+    }
+    .season-thumbs {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px;
+    }
+    .s-card {
+      border-radius: 5px; overflow: hidden; border: 2px solid rgba(255,255,255,0.12);
+      background: rgba(0,0,0,0.28); text-align: center;
+    }
+    .s-card.active { border-color: #f2be42; }
+    .s-card img { width: 100%; height: 82px; object-fit: cover; display: block; }
+    .s-card span { display: block; padding: 6px; font-size: 13px; letter-spacing: 0.14em; text-transform: lowercase; }
+    .s-card.active span { color: #f2be42; font-weight: 600; }
+
+    .opts-col { display: flex; flex-direction: column; justify-content: space-between; }
+    .section-lbl { font-size: 12px; letter-spacing: 0.20em; color: rgba(247,244,236,0.60); text-transform: lowercase; margin-bottom: 8px; }
+    .minimap-box {
+      background: rgba(14,18,22,0.45); border: 1px solid rgba(255,255,255,0.10);
+      border-radius: 6px; padding: 14px 18px; display: flex; align-items: center; justify-content: space-between;
+    }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .pill {
+      padding: 9px 15px; border-radius: 4px; font-size: 14px; letter-spacing: 0.12em;
+      text-transform: lowercase; background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.12); color: rgba(247,244,236,0.82);
+    }
+    .pill.active { background: #f2be42; color: #181c20; font-weight: 600; border-color: #f2be42; }
+    .surface-bar {
+      height: 8px; border-radius: 4px; overflow: hidden; display: flex; margin-top: 8px;
+    }
+    .cta-btn {
+      padding: 18px 28px; border-radius: 5px; text-align: center;
+      background: #e8483c; color: #fbf8f1; font-size: 20px; font-weight: 600;
+      letter-spacing: 0.18em; text-transform: lowercase;
+      box-shadow: 0 10px 26px rgba(232,72,60,0.35);
+    }
+    </style></head><body>
+      <img class="bg" src="file:///Users/swastik/Documents/art of rally/renders/finland_noormarkku_autumn.png" />
+      <div class="vignette"></div>
+      <div class="layer">
+        <div class="header">
+          <div class="crumb">custom rally &nbsp;/&nbsp; <strong>select stage</strong></div>
+          <div class="step-pill">step 1 of 2 • location &amp; season</div>
+        </div>
+
+        <div class="loc-tabs">
+          <div class="loc-tab active">finland</div>
+          <div class="loc-tab">sardinia</div>
+          <div class="loc-tab">norway</div>
+          <div class="loc-tab">germany</div>
+          <div class="loc-tab">japan</div>
+          <div class="loc-tab">kenya</div>
+          <div class="loc-tab">indonesia</div>
+          <div class="loc-tab">australia</div>
+        </div>
+
+        <div class="stage-list">
+          <div class="stage-row active"><span class="stage-name">noormarkku</span><span class="stage-meta">7.8 km • gravel</span></div>
+          <div class="stage-row"><span class="stage-name">lamppi</span><span class="stage-meta">6.4 km • gravel</span></div>
+          <div class="stage-row"><span class="stage-name">palus</span><span class="stage-meta">8.2 km • gravel</span></div>
+          <div class="stage-row"><span class="stage-name">lassila</span><span class="stage-meta">5.9 km • gravel</span></div>
+          <div class="stage-row"><span class="stage-name">kairila</span><span class="stage-meta">7.1 km • gravel</span></div>
+          <div class="stage-row"><span class="stage-name">haapajarvi</span><span class="stage-meta">9.4 km • gravel</span></div>
+          <div class="stage-row"><span class="stage-name">korkatti lakes</span><span class="stage-meta">free roam • open map</span></div>
+        </div>
+
+        <div class="detail-card">
+          <div class="preview-col">
+            <div class="main-thumb">
+              <img src="file:///Users/swastik/Documents/art of rally/renders/finland_noormarkku_autumn.png" />
+              <div class="thumb-tag">finland / noormarkku — autumn</div>
+            </div>
+            <div>
+              <div class="section-lbl">season terrain preview (4 seasons)</div>
+              <div class="season-thumbs">
+                <div class="s-card"><img src="file:///Users/swastik/Documents/art of rally/renders/finland_noormarkku_spring.png" /><span>spring</span></div>
+                <div class="s-card"><img src="file:///Users/swastik/Documents/art of rally/renders/finland_noormarkku_summer.png" /><span>summer</span></div>
+                <div class="s-card active"><img src="file:///Users/swastik/Documents/art of rally/renders/finland_noormarkku_autumn.png" /><span>autumn</span></div>
+                <div class="s-card"><img src="file:///Users/swastik/Documents/art of rally/renders/finland_noormarkku_winter.png" /><span>winter</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="opts-col">
+            <div>
+              <div class="section-lbl">stage route &amp; elevation</div>
+              <div class="minimap-box">
+                <svg width="150" height="96" viewBox="0 0 150 96" fill="none">
+                  <path d="M16 82 C36 62, 30 28, 62 20 C96 12, 126 32, 114 54 C102 74, 78 60, 92 84" stroke="#f2be42" stroke-width="4.5" stroke-linecap="round"/>
+                  <circle cx="16" cy="82" r="5" fill="#4cd97b"/>
+                  <circle cx="92" cy="84" r="5" fill="#e8483c"/>
+                </svg>
+                <div style="text-align:right">
+                  <div style="font-size:20px;font-weight:600;letter-spacing:0.1em">7.8 km</div>
+                  <div style="font-size:12px;opacity:0.7;letter-spacing:0.12em;margin-top:4px">elevation +84m</div>
+                </div>
+              </div>
+
+              <div class="section-lbl" style="margin-top:16px">surface mix (gravel 92% / tarmac 8%)</div>
+              <div class="surface-bar">
+                <div style="width:92%; background:#d49d56;"></div>
+                <div style="width:8%; background:#646a73;"></div>
+              </div>
+
+              <div class="section-lbl" style="margin-top:18px">direction</div>
+              <div class="pill-row">
+                <div class="pill active">forward</div>
+                <div class="pill">reverse (- r)</div>
+              </div>
+
+              <div class="section-lbl">weather &amp; time of day</div>
+              <div class="pill-row">
+                <div class="pill">morning</div>
+                <div class="pill active">sunset</div>
+                <div class="pill">fog</div>
+                <div class="pill">rain</div>
+                <div class="pill">night</div>
+              </div>
+            </div>
+
+            <div class="cta-btn">select car &nbsp;&rarr;</div>
+          </div>
+        </div>
+
+        <div class="hint-bar">
+          <div><span class="key">q / e</span>switch country</div>
+          <div><span class="key">enter</span>confirm stage</div>
+          <div><span class="key">esc</span>back</div>
+        </div>
+      </div>
+    </body></html>

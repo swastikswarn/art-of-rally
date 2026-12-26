@@ -1,0 +1,121 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+    
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1920px; height: 1080px; overflow: hidden;
+    font-family: 'Avenir Next', 'Helvetica Neue', 'SF Pro Display', -apple-system, sans-serif;
+    color: #f7f4ec;
+    -webkit-font-smoothing: antialiased;
+    user-select: none;
+  }
+  .bg {
+    position: absolute; inset: 0;
+    width: 1920px; height: 1080px;
+    object-fit: cover;
+    z-index: 0;
+  }
+  .vignette {
+    position: absolute; inset: 0; z-index: 1;
+    background: linear-gradient(90deg, rgba(16,20,24,0.68) 0%, rgba(16,20,24,0.34) 45%, rgba(16,20,24,0.08) 100%);
+  }
+  .layer { position: relative; z-index: 2; width: 100%; height: 100%; }
+  .hint-bar {
+    position: absolute; bottom: 38px; right: 56px;
+    display: flex; gap: 28px; align-items: center;
+    font-size: 16px; letter-spacing: 0.10em; text-transform: lowercase;
+    color: rgba(247,244,236,0.85);
+  }
+  .key {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-width: 28px; height: 28px; padding: 0 8px;
+    border: 1.5px solid rgba(247,244,236,0.75); border-radius: 5px;
+    font-size: 13px; font-weight: 600; margin-right: 8px;
+    background: rgba(20,24,28,0.45);
+  }
+
+    .logo-wrap {
+      position: absolute; top: 82px; left: 92px;
+    }
+    .logo-title {
+      font-size: 64px; font-weight: 300; letter-spacing: 0.22em;
+      text-transform: lowercase; color: #fbf8f1;
+      text-shadow: 0 4px 24px rgba(0,0,0,0.35);
+    }
+    .logo-title strong { font-weight: 700; }
+    .stripe-bar {
+      display: flex; gap: 6px; margin-top: 14px;
+    }
+    .stripe { height: 4px; border-radius: 2px; }
+    .menu-stack {
+      position: absolute; top: 280px; left: 92px;
+      display: flex; flex-direction: column; gap: 10px; width: 380px;
+    }
+    .menu-item {
+      padding: 15px 24px;
+      font-size: 24px; font-weight: 400; letter-spacing: 0.14em;
+      text-transform: lowercase; color: rgba(251,248,241,0.78);
+      border-radius: 4px;
+      display: flex; align-items: center; justify-content: space-between;
+      transition: all 0.2s;
+    }
+    .menu-item.active {
+      background: rgba(251,248,241,0.94);
+      color: #1a1f24;
+      font-weight: 600;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.22);
+      transform: translateX(10px);
+    }
+    .menu-sub {
+      font-size: 12px; letter-spacing: 0.16em; opacity: 0.65;
+    }
+    .footer-meta {
+      position: absolute; bottom: 38px; left: 92px;
+      font-size: 14px; letter-spacing: 0.16em; color: rgba(251,248,241,0.62);
+      text-transform: lowercase;
+    }
+    .daily-badge {
+      position: absolute; top: 96px; right: 64px;
+      background: rgba(22,26,30,0.62); backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.16);
+      padding: 16px 24px; border-radius: 6px;
+      text-align: right;
+    }
+    .daily-badge .lbl { font-size: 11px; letter-spacing: 0.20em; color: #f2be42; text-transform: lowercase; }
+    .daily-badge .val { font-size: 18px; letter-spacing: 0.10em; margin-top: 4px; text-transform: lowercase; }
+    </style></head><body>
+      <img class="bg" src="file:///Users/swastik/Documents/art of rally/renders/_bg_homescreen.png" />
+      <div class="vignette"></div>
+      <div class="layer">
+        <div class="logo-wrap">
+          <div class="logo-title">art of <strong>rally</strong></div>
+          <div class="stripe-bar">
+            <div class="stripe" style="width: 58px; background:#e8483c;"></div>
+            <div class="stripe" style="width: 34px; background:#f2be42;"></div>
+            <div class="stripe" style="width: 24px; background:#3b82d6;"></div>
+          </div>
+        </div>
+
+        <div class="daily-badge">
+          <div class="lbl">daily event — group b</div>
+          <div class="val">finland / noormarkku • autumn</div>
+        </div>
+
+        <div class="menu-stack">
+          <div class="menu-item active"><span>career</span><span class="menu-sub">1967 — 1999</span></div>
+          <div class="menu-item"><span>time attack</span></div>
+          <div class="menu-item"><span>custom rally</span></div>
+          <div class="menu-item"><span>free roam</span></div>
+          <div class="menu-item"><span>online events</span></div>
+          <div class="menu-item"><span>replays</span></div>
+          <div class="menu-item"><span>options</span></div>
+          <div class="menu-item"><span>quit</span></div>
+        </div>
+
+        <div class="footer-meta">funselektor-inspired edition • 66 vehicles • 8 locations • 4 seasons</div>
+        <div class="hint-bar">
+          <div><span class="key">enter</span>select</div>
+          <div><span class="key">p</span>photo mode</div>
+          <div><span class="key">esc</span>back</div>
+        </div>
+      </div>
+    </body></html>

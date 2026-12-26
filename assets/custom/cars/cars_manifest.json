@@ -1,0 +1,596 @@
+[
+  {
+    "name": "the esky v1",
+    "slug": "the_esky_v1",
+    "group": "group_2",
+    "real_counterpart": "1968 Ford Escort RS1600",
+    "archetype": "classic_coupe",
+    "glb": "assets/custom/cars/group_2/the_esky_v1.glb",
+    "blend": "assets/custom/cars/group_2/the_esky_v1.blend"
+  },
+  {
+    "name": "the meanie",
+    "slug": "the_meanie",
+    "group": "group_2",
+    "real_counterpart": "1965 Austin Mini Cooper S",
+    "archetype": "compact_hatch",
+    "glb": "assets/custom/cars/group_2/the_meanie.glb",
+    "blend": "assets/custom/cars/group_2/the_meanie.blend"
+  },
+  {
+    "name": "la montaine",
+    "slug": "la_montaine",
+    "group": "group_2",
+    "real_counterpart": "1969 Alpine A110",
+    "archetype": "wedge_mid",
+    "glb": "assets/custom/cars/group_2/la_montaine.glb",
+    "blend": "assets/custom/cars/group_2/la_montaine.blend"
+  },
+  {
+    "name": "das 220",
+    "slug": "das_220",
+    "group": "group_2",
+    "real_counterpart": "1971 BMW 2002 Ti",
+    "archetype": "classic_coupe",
+    "glb": "assets/custom/cars/group_2/das_220.glb",
+    "blend": "assets/custom/cars/group_2/das_220.blend"
+  },
+  {
+    "name": "das 119i",
+    "slug": "das_119i",
+    "group": "group_2",
+    "real_counterpart": "1967 Porsche 911",
+    "archetype": "rear_911",
+    "glb": "assets/custom/cars/group_2/das_119i.glb",
+    "blend": "assets/custom/cars/group_2/das_119i.blend"
+  },
+  {
+    "name": "le gorde",
+    "slug": "le_gorde",
+    "group": "group_2",
+    "real_counterpart": "1967 Renault 8 Gordini",
+    "archetype": "box_sedan",
+    "glb": "assets/custom/cars/group_2/le_gorde.glb",
+    "blend": "assets/custom/cars/group_2/le_gorde.blend"
+  },
+  {
+    "name": "la regina",
+    "slug": "la_regina",
+    "group": "group_2",
+    "real_counterpart": "1969 Lancia Fulvia Coupe",
+    "archetype": "classic_coupe",
+    "glb": "assets/custom/cars/group_2/la_regina.glb",
+    "blend": "assets/custom/cars/group_2/la_regina.blend"
+  },
+  {
+    "name": "the rotary kei",
+    "slug": "the_rotary_kei",
+    "group": "group_2",
+    "real_counterpart": "Honda Acty (Rotary Kei)",
+    "archetype": "kei_truck",
+    "glb": "assets/custom/cars/group_2/the_rotary_kei.glb",
+    "blend": "assets/custom/cars/group_2/the_rotary_kei.blend"
+  },
+  {
+    "name": "the esky v2",
+    "slug": "the_esky_v2",
+    "group": "group_3",
+    "real_counterpart": "1977 Ford Escort RS1800",
+    "archetype": "classic_coupe",
+    "glb": "assets/custom/cars/group_3/the_esky_v2.glb",
+    "blend": "assets/custom/cars/group_3/the_esky_v2.blend"
+  },
+  {
+    "name": "il nonno 313",
+    "slug": "il_nonno_313",
+    "group": "group_3",
+    "real_counterpart": "1976 Fiat 131 Abarth",
+    "archetype": "box_sedan",
+    "glb": "assets/custom/cars/group_3/il_nonno_313.glb",
+    "blend": "assets/custom/cars/group_3/il_nonno_313.blend"
+  },
+  {
+    "name": "the rotary 3",
+    "slug": "the_rotary_3",
+    "group": "group_3",
+    "real_counterpart": "1975 Mazda RX-3",
+    "archetype": "classic_coupe",
+    "glb": "assets/custom/cars/group_3/the_rotary_3.glb",
+    "blend": "assets/custom/cars/group_3/the_rotary_3.blend"
+  },
+  {
+    "name": "la wedge",
+    "slug": "la_wedge",
+    "group": "group_3",
+    "real_counterpart": "1974 Lancia Stratos",
+    "archetype": "wedge_mid",
+    "glb": "assets/custom/cars/group_3/la_wedge.glb",
+    "blend": "assets/custom/cars/group_3/la_wedge.blend"
+  },
+  {
+    "name": "il cavallo 803",
+    "slug": "il_cavallo_803",
+    "group": "group_3",
+    "real_counterpart": "1977 Ferrari 308 GTB",
+    "archetype": "wedge_mid",
+    "glb": "assets/custom/cars/group_3/il_cavallo_803.glb",
+    "blend": "assets/custom/cars/group_3/il_cavallo_803.blend"
+  },
+  {
+    "name": "das 119e",
+    "slug": "das_119e",
+    "group": "group_3",
+    "real_counterpart": "1978 Porsche 911 SC Safari",
+    "archetype": "rear_911",
+    "glb": "assets/custom/cars/group_3/das_119e.glb",
+    "blend": "assets/custom/cars/group_3/das_119e.blend"
+  },
+  {
+    "name": "la hepta",
+    "slug": "la_hepta",
+    "group": "group_3",
+    "real_counterpart": "1973 Renault 17 TL",
+    "archetype": "classic_coupe",
+    "glb": "assets/custom/cars/group_3/la_hepta.glb",
+    "blend": "assets/custom/cars/group_3/la_hepta.blend"
+  },
+  {
+    "name": "the pebble v1",
+    "slug": "the_pebble_v1",
+    "group": "group_3",
+    "real_counterpart": "1974 Skoda 200 RS",
+    "archetype": "classic_coupe",
+    "glb": "assets/custom/cars/group_3/the_pebble_v1.glb",
+    "blend": "assets/custom/cars/group_3/the_pebble_v1.blend"
+  },
+  {
+    "name": "the pebble v2",
+    "slug": "the_pebble_v2",
+    "group": "group_3",
+    "real_counterpart": "1975 Skoda 130 RS",
+    "archetype": "classic_coupe",
+    "glb": "assets/custom/cars/group_3/the_pebble_v2.glb",
+    "blend": "assets/custom/cars/group_3/the_pebble_v2.blend"
+  },
+  {
+    "name": "the zetto",
+    "slug": "the_zetto",
+    "group": "group_3",
+    "real_counterpart": "1971 Datsun 240Z",
+    "archetype": "wedge_mid",
+    "glb": "assets/custom/cars/group_3/the_zetto.glb",
+    "blend": "assets/custom/cars/group_3/the_zetto.blend"
+  },
+  {
+    "name": "le cinq",
+    "slug": "le_cinq",
+    "group": "group_4",
+    "real_counterpart": "1980 Renault 5 Turbo",
+    "archetype": "hot_hatch_b",
+    "glb": "assets/custom/cars/group_4/le_cinq.glb",
+    "blend": "assets/custom/cars/group_4/le_cinq.blend"
+  },
+  {
+    "name": "das whip",
+    "slug": "das_whip",
+    "group": "group_4",
+    "real_counterpart": "1987 BMW M3",
+    "archetype": "box_sedan",
+    "glb": "assets/custom/cars/group_4/das_whip.glb",
+    "blend": "assets/custom/cars/group_4/das_whip.blend"
+  },
+  {
+    "name": "turbo brick",
+    "slug": "turbo_brick",
+    "group": "group_4",
+    "real_counterpart": "1986 Volvo 240 Turbo",
+    "archetype": "box_sedan",
+    "glb": "assets/custom/cars/group_4/turbo_brick.glb",
+    "blend": "assets/custom/cars/group_4/turbo_brick.blend"
+  },
+  {
+    "name": "das uberwhip",
+    "slug": "das_uberwhip",
+    "group": "group_4",
+    "real_counterpart": "1981 BMW M1",
+    "archetype": "wedge_mid",
+    "glb": "assets/custom/cars/group_4/das_uberwhip.glb",
+    "blend": "assets/custom/cars/group_4/das_uberwhip.blend"
+  },
+  {
+    "name": "the cozzie sr5",
+    "slug": "the_cozzie_sr5",
+    "group": "group_4",
+    "real_counterpart": "1987 Ford Sierra RS Cosworth",
+    "archetype": "classic_coupe",
+    "glb": "assets/custom/cars/group_4/the_cozzie_sr5.glb",
+    "blend": "assets/custom/cars/group_4/the_cozzie_sr5.blend"
+  },
+  {
+    "name": "the original",
+    "slug": "the_original",
+    "group": "group_4",
+    "real_counterpart": "1985 Toyota AE86 Trueno",
+    "archetype": "classic_coupe",
+    "glb": "assets/custom/cars/group_4/the_original.glb",
+    "blend": "assets/custom/cars/group_4/the_original.blend"
+  },
+  {
+    "name": "la super montaine",
+    "slug": "la_super_montaine",
+    "group": "group_4",
+    "real_counterpart": "1977 Alpine A310",
+    "archetype": "wedge_mid",
+    "glb": "assets/custom/cars/group_4/la_super_montaine.glb",
+    "blend": "assets/custom/cars/group_4/la_super_montaine.blend"
+  },
+  {
+    "name": "la longana",
+    "slug": "la_longana",
+    "group": "group_4",
+    "real_counterpart": "1980 Alfa Romeo Alfetta",
+    "archetype": "box_sedan",
+    "glb": "assets/custom/cars/group_4/la_longana.glb",
+    "blend": "assets/custom/cars/group_4/la_longana.blend"
+  },
+  {
+    "name": "the gazelle",
+    "slug": "the_gazelle",
+    "group": "group_4",
+    "real_counterpart": "1980 Datsun 160J",
+    "archetype": "box_sedan",
+    "glb": "assets/custom/cars/group_4/the_gazelle.glb",
+    "blend": "assets/custom/cars/group_4/the_gazelle.blend"
+  },
+  {
+    "name": "das scholar",
+    "slug": "das_scholar",
+    "group": "group_4",
+    "real_counterpart": "1981 Opel Ascona 400",
+    "archetype": "box_sedan",
+    "glb": "assets/custom/cars/group_4/das_scholar.glb",
+    "blend": "assets/custom/cars/group_4/das_scholar.blend"
+  },
+  {
+    "name": "the 4r6",
+    "slug": "the_4r6",
+    "group": "group_b",
+    "real_counterpart": "1986 MG Metro 6R4",
+    "archetype": "hot_hatch_b",
+    "glb": "assets/custom/cars/group_b/the_4r6.glb",
+    "blend": "assets/custom/cars/group_b/the_4r6.blend"
+  },
+  {
+    "name": "le 502",
+    "slug": "le_502",
+    "group": "group_b",
+    "real_counterpart": "1985 Peugeot 205 T16",
+    "archetype": "hot_hatch_b",
+    "glb": "assets/custom/cars/group_b/le_502.glb",
+    "blend": "assets/custom/cars/group_b/le_502.blend"
+  },
+  {
+    "name": "das hammer v1",
+    "slug": "das_hammer_v1",
+    "group": "group_b",
+    "real_counterpart": "1981 Audi quattro",
+    "archetype": "group_b_coupe",
+    "glb": "assets/custom/cars/group_b/das_hammer_v1.glb",
+    "blend": "assets/custom/cars/group_b/das_hammer_v1.blend"
+  },
+  {
+    "name": "das hammer v2",
+    "slug": "das_hammer_v2",
+    "group": "group_b",
+    "real_counterpart": "1985 Audi Sport quattro S1",
+    "archetype": "group_b_coupe",
+    "glb": "assets/custom/cars/group_b/das_hammer_v2.glb",
+    "blend": "assets/custom/cars/group_b/das_hammer_v2.blend"
+  },
+  {
+    "name": "il gorilla 4s",
+    "slug": "il_gorilla_4s",
+    "group": "group_b",
+    "real_counterpart": "1986 Lancia Delta S4",
+    "archetype": "hot_hatch_b",
+    "glb": "assets/custom/cars/group_b/il_gorilla_4s.glb",
+    "blend": "assets/custom/cars/group_b/il_gorilla_4s.blend"
+  },
+  {
+    "name": "the cozzie sr2",
+    "slug": "the_cozzie_sr2",
+    "group": "group_b",
+    "real_counterpart": "1985 Ford RS200",
+    "archetype": "wedge_mid",
+    "glb": "assets/custom/cars/group_b/the_cozzie_sr2.glb",
+    "blend": "assets/custom/cars/group_b/the_cozzie_sr2.blend"
+  },
+  {
+    "name": "the cozzie sr71",
+    "slug": "the_cozzie_sr71",
+    "group": "group_b",
+    "real_counterpart": "1982 Ford Escort RS1700T",
+    "archetype": "classic_coupe",
+    "glb": "assets/custom/cars/group_b/the_cozzie_sr71.glb",
+    "blend": "assets/custom/cars/group_b/the_cozzie_sr71.blend"
+  },
+  {
+    "name": "the rotary b7",
+    "slug": "the_rotary_b7",
+    "group": "group_b",
+    "real_counterpart": "1984 Mazda RX-7 Group B",
+    "archetype": "wedge_mid",
+    "glb": "assets/custom/cars/group_b/the_rotary_b7.glb",
+    "blend": "assets/custom/cars/group_b/the_rotary_b7.blend"
+  },
+  {
+    "name": "das hammer v3",
+    "slug": "das_hammer_v3",
+    "group": "group_b",
+    "real_counterpart": "1984 Audi Sport quattro RS001",
+    "archetype": "group_b_coupe",
+    "glb": "assets/custom/cars/group_b/das_hammer_v3.glb",
+    "blend": "assets/custom/cars/group_b/das_hammer_v3.blend"
+  },
+  {
+    "name": "il monster",
+    "slug": "il_monster",
+    "group": "group_b",
+    "real_counterpart": "1984 Lancia 037 Rally",
+    "archetype": "wedge_mid",
+    "glb": "assets/custom/cars/group_b/il_monster.glb",
+    "blend": "assets/custom/cars/group_b/il_monster.blend"
+  },
+  {
+    "name": "il cavallo 882",
+    "slug": "il_cavallo_882",
+    "group": "group_b",
+    "real_counterpart": "1986 Ferrari 288 GTO Evo",
+    "archetype": "wedge_mid",
+    "glb": "assets/custom/cars/group_b/il_cavallo_882.glb",
+    "blend": "assets/custom/cars/group_b/il_cavallo_882.blend"
+  },
+  {
+    "name": "le cinq b",
+    "slug": "le_cinq_b",
+    "group": "group_b",
+    "real_counterpart": "1985 Renault 5 Maxi Turbo",
+    "archetype": "hot_hatch_b",
+    "glb": "assets/custom/cars/group_b/le_cinq_b.glb",
+    "blend": "assets/custom/cars/group_b/le_cinq_b.blend"
+  },
+  {
+    "name": "the king of africa",
+    "slug": "the_king_of_africa",
+    "group": "group_b",
+    "real_counterpart": "1983 Toyota Celica Twin-Cam",
+    "archetype": "group_b_coupe",
+    "glb": "assets/custom/cars/group_b/the_king_of_africa.glb",
+    "blend": "assets/custom/cars/group_b/the_king_of_africa.blend"
+  },
+  {
+    "name": "das 559",
+    "slug": "das_559",
+    "group": "group_b",
+    "real_counterpart": "1985 Porsche 959 Rally Raid",
+    "archetype": "rear_911",
+    "glb": "assets/custom/cars/group_b/das_559.glb",
+    "blend": "assets/custom/cars/group_b/das_559.blend"
+  },
+  {
+    "name": "the hyena",
+    "slug": "the_hyena",
+    "group": "group_b",
+    "real_counterpart": "1983 Nissan 240RS",
+    "archetype": "group_b_coupe",
+    "glb": "assets/custom/cars/group_b/the_hyena.glb",
+    "blend": "assets/custom/cars/group_b/the_hyena.blend"
+  },
+  {
+    "name": "das uberspeedvan",
+    "slug": "das_uberspeedvan",
+    "group": "group_b",
+    "real_counterpart": "1984 VW LT 35 Support Van",
+    "archetype": "rally_van",
+    "glb": "assets/custom/cars/group_b/das_uberspeedvan.glb",
+    "blend": "assets/custom/cars/group_b/das_uberspeedvan.blend"
+  },
+  {
+    "name": "das maestro",
+    "slug": "das_maestro",
+    "group": "group_b",
+    "real_counterpart": "1984 Opel Manta 400",
+    "archetype": "group_b_coupe",
+    "glb": "assets/custom/cars/group_b/das_maestro.glb",
+    "blend": "assets/custom/cars/group_b/das_maestro.blend"
+  },
+  {
+    "name": "das eibenhammer",
+    "slug": "das_eibenhammer",
+    "group": "group_s",
+    "real_counterpart": "1986 Audi quattro RS 002",
+    "archetype": "group_s_proto",
+    "glb": "assets/custom/cars/group_s/das_eibenhammer.glb",
+    "blend": "assets/custom/cars/group_s/das_eibenhammer.blend"
+  },
+  {
+    "name": "the rotary s7",
+    "slug": "the_rotary_s7",
+    "group": "group_s",
+    "real_counterpart": "1986 Mazda RX-7 Group S",
+    "archetype": "group_s_proto",
+    "glb": "assets/custom/cars/group_s/the_rotary_s7.glb",
+    "blend": "assets/custom/cars/group_s/the_rotary_s7.blend"
+  },
+  {
+    "name": "the umibozu",
+    "slug": "the_umibozu",
+    "group": "group_s",
+    "real_counterpart": "1985 Toyota 222D",
+    "archetype": "group_s_proto",
+    "glb": "assets/custom/cars/group_s/the_umibozu.glb",
+    "blend": "assets/custom/cars/group_s/the_umibozu.blend"
+  },
+  {
+    "name": "il gorilla e1",
+    "slug": "il_gorilla_e1",
+    "group": "group_s",
+    "real_counterpart": "1986 Lancia ECV",
+    "archetype": "group_s_proto",
+    "glb": "assets/custom/cars/group_s/il_gorilla_e1.glb",
+    "blend": "assets/custom/cars/group_s/il_gorilla_e1.blend"
+  },
+  {
+    "name": "le 504",
+    "slug": "le_504",
+    "group": "group_s",
+    "real_counterpart": "1987 Peugeot 405 Turbo 16",
+    "archetype": "group_s_proto",
+    "glb": "assets/custom/cars/group_s/le_504.glb",
+    "blend": "assets/custom/cars/group_s/le_504.blend"
+  },
+  {
+    "name": "il gorilla e2",
+    "slug": "il_gorilla_e2",
+    "group": "group_s",
+    "real_counterpart": "1988 Lancia ECV 2",
+    "archetype": "group_s_proto",
+    "glb": "assets/custom/cars/group_s/il_gorilla_e2.glb",
+    "blend": "assets/custom/cars/group_s/il_gorilla_e2.blend"
+  },
+  {
+    "name": "das superbaus",
+    "slug": "das_superbaus",
+    "group": "group_s",
+    "real_counterpart": "1986 Opel Kadett Rallye 4x4",
+    "archetype": "hot_hatch_b",
+    "glb": "assets/custom/cars/group_s/das_superbaus.glb",
+    "blend": "assets/custom/cars/group_s/das_superbaus.blend"
+  },
+  {
+    "name": "the t22",
+    "slug": "the_t22",
+    "group": "group_s",
+    "real_counterpart": "1987 Lada Samara S-proto",
+    "archetype": "group_s_proto",
+    "glb": "assets/custom/cars/group_s/the_t22.glb",
+    "blend": "assets/custom/cars/group_s/the_t22.blend"
+  },
+  {
+    "name": "il gorillona",
+    "slug": "il_gorillona",
+    "group": "group_a",
+    "real_counterpart": "1992 Lancia Delta Integrale",
+    "archetype": "hot_hatch_b",
+    "glb": "assets/custom/cars/group_a/il_gorillona.glb",
+    "blend": "assets/custom/cars/group_a/il_gorillona.blend"
+  },
+  {
+    "name": "the fujin",
+    "slug": "the_fujin",
+    "group": "group_a",
+    "real_counterpart": "1997 Subaru Impreza WRC",
+    "archetype": "group_a_wrc",
+    "glb": "assets/custom/cars/group_a/the_fujin.glb",
+    "blend": "assets/custom/cars/group_a/the_fujin.blend"
+  },
+  {
+    "name": "the liftback",
+    "slug": "the_liftback",
+    "group": "group_a",
+    "real_counterpart": "1993 Toyota Celica GT-Four",
+    "archetype": "group_a_wrc",
+    "glb": "assets/custom/cars/group_a/the_liftback.glb",
+    "blend": "assets/custom/cars/group_a/the_liftback.blend"
+  },
+  {
+    "name": "the max attack",
+    "slug": "the_max_attack",
+    "group": "group_a",
+    "real_counterpart": "1999 Mitsubishi Lancer Evo VI",
+    "archetype": "group_a_wrc",
+    "glb": "assets/custom/cars/group_a/the_max_attack.glb",
+    "blend": "assets/custom/cars/group_a/the_max_attack.blend"
+  },
+  {
+    "name": "the cozzie 90",
+    "slug": "the_cozzie_90",
+    "group": "group_a",
+    "real_counterpart": "1993 Ford Escort RS Cosworth",
+    "archetype": "group_a_wrc",
+    "glb": "assets/custom/cars/group_a/the_cozzie_90.glb",
+    "blend": "assets/custom/cars/group_a/the_cozzie_90.blend"
+  },
+  {
+    "name": "the kingpin",
+    "slug": "the_kingpin",
+    "group": "group_a",
+    "real_counterpart": "1999 Ford Focus WRC",
+    "archetype": "hot_hatch_b",
+    "glb": "assets/custom/cars/group_a/the_kingpin.glb",
+    "blend": "assets/custom/cars/group_a/the_kingpin.blend"
+  },
+  {
+    "name": "lil monkey",
+    "slug": "lil_monkey",
+    "group": "bonus",
+    "real_counterpart": "Piaggio Ape Tricycle",
+    "archetype": "trike",
+    "glb": "assets/custom/cars/bonus/lil_monkey.glb",
+    "blend": "assets/custom/cars/bonus/lil_monkey.blend"
+  },
+  {
+    "name": "das speedvan",
+    "slug": "das_speedvan",
+    "group": "bonus",
+    "real_counterpart": "Volkswagen LT Van",
+    "archetype": "rally_van",
+    "glb": "assets/custom/cars/bonus/das_speedvan.glb",
+    "blend": "assets/custom/cars/bonus/das_speedvan.blend"
+  },
+  {
+    "name": "das hi-speedvan",
+    "slug": "das_hi_speedvan",
+    "group": "bonus",
+    "real_counterpart": "Volkswagen LT Sport Van",
+    "archetype": "rally_van",
+    "glb": "assets/custom/cars/bonus/das_hi_speedvan.glb",
+    "blend": "assets/custom/cars/bonus/das_hi_speedvan.blend"
+  },
+  {
+    "name": "das cube van",
+    "slug": "das_cube_van",
+    "group": "bonus",
+    "real_counterpart": "Volkswagen LT Box Van",
+    "archetype": "rally_van",
+    "glb": "assets/custom/cars/bonus/das_cube_van.glb",
+    "blend": "assets/custom/cars/bonus/das_cube_van.blend"
+  },
+  {
+    "name": "funselektors van",
+    "slug": "funselektors_van",
+    "group": "bonus",
+    "real_counterpart": "Ford Transit Camper Van",
+    "archetype": "rally_van",
+    "glb": "assets/custom/cars/bonus/funselektors_van.glb",
+    "blend": "assets/custom/cars/bonus/funselektors_van.blend"
+  },
+  {
+    "name": "dakar truck",
+    "slug": "dakar_truck",
+    "group": "bonus",
+    "real_counterpart": "KamAZ 4911 Dakar Truck",
+    "archetype": "dakar_truck",
+    "glb": "assets/custom/cars/bonus/dakar_truck.glb",
+    "blend": "assets/custom/cars/bonus/dakar_truck.blend"
+  },
+  {
+    "name": "log transporter",
+    "slug": "log_transporter",
+    "group": "bonus",
+    "real_counterpart": "Scania 113H Log Carrier",
+    "archetype": "log_truck",
+    "glb": "assets/custom/cars/bonus/log_transporter.glb",
+    "blend": "assets/custom/cars/bonus/log_transporter.blend"
+  }
+]
